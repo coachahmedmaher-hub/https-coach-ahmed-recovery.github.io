@@ -3,412 +3,474 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كابتن أحمد ماهر | الاستشفاء الرياضي والحجامة</title>
-<meta name="description" content="جلسات مساج رياضي وحجامة منزلية برايفت في الإمارات مع كابتن أحمد ماهر. Sports massage & cupping home sessions in the UAE.">
-<meta property="og:title" content="كابتن أحمد ماهر | Coach Ahmed Maher">
-<meta property="og:description" content="مساج رياضي وحجامة · Sports massage & cupping · Private home sessions">
+<title>كابتن أحمد ماهر | فين الوجع؟</title>
+<meta name="description" content="جلسات مساج رياضي وحجامة منزلية برايفت في الإمارات مع كابتن أحمد ماهر. Sports massage &amp; cupping home sessions in the UAE.">
+<meta property="og:title" content="كابتن أحمد ماهر | فين الوجع؟">
+<meta property="og:description" content="مساج رياضي وحجامة · جلسات منزلية برايفت · Sports massage &amp; cupping">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#111315">
+<meta name="theme-color" content="#13151B">
 <meta name="color-scheme" content="dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap">
 <style>
+/* Body map + charge. Night background; charge runs coral (pain) -> amber (charging) -> mint (recovered). */
 :root{
-  --bg:#111315;
-  --surface:#1B1E21;
-  --line:#2A2E32;
-  --chip:#3A3F44;
-  --text:#F4F4EF;
-  --text-2:#E6E8E3;
-  --muted:#B4B9B5;
-  --muted-2:#A3A8A4;
-  --accent:#D9FF4A;
-  --on-accent:#111315;
-  --on-accent-2:#2C3108;
-  --warn:#FFB547;
-  --warn-bg:#2A2112;
-  --display:'Readex Pro','IBM Plex Sans Arabic',sans-serif;
-  --body:'IBM Plex Sans Arabic','Readex Pro',sans-serif;
+  --bg:#13151B;
+  --card:#1B1E26;
+  --card-2:#232733;
+  --ink:#F6F1E9;
+  --muted:#A6A9B4;
+  --line:rgba(246,241,233,.10);
+  --coral:#FF6B4F;
+  --amber:#FFB34A;
+  --mint:#46D9A8;
+  --wa:#25D366;
+  --display:'Lalezar','Cairo',sans-serif;
+  --body:'Cairo',system-ui,sans-serif;
+  color-scheme:dark;
 }
-html[lang="hi"]{--display:'Noto Sans Devanagari','Readex Pro',sans-serif;--body:'Noto Sans Devanagari',sans-serif}
-html[lang="ur"]{--display:'Noto Naskh Arabic',serif;--body:'Noto Naskh Arabic',serif}
-html[lang="en"]{--display:'Readex Pro',sans-serif;--body:'Readex Pro',sans-serif}
+html[lang="hi"]{--display:'Noto Sans Devanagari','Cairo',sans-serif;--body:'Noto Sans Devanagari','Cairo',sans-serif}
+html[lang="ur"]{--display:'Noto Naskh Arabic','Cairo',serif;--body:'Noto Naskh Arabic','Cairo',serif}
+html[lang="hi"] .disp,html[lang="ur"] .disp{font-weight:700}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.5}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;
+  background-image:radial-gradient(90% 40% at 100% 0%,rgba(255,107,79,.16),transparent 70%),radial-gradient(70% 30% at 0% 22%,rgba(70,217,168,.08),transparent 70%)}
 a{color:inherit}
-.wrap{max-width:680px;margin:0 auto;padding:20px 16px 120px}
-@media (min-width:600px){.wrap{padding:28px 32px 120px}}
+[hidden]{display:none !important}
+.wrap{max-width:520px;margin:0 auto;padding:16px 16px 110px;display:flex;flex-direction:column;gap:24px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1,h2,h3{text-wrap:balance}
+.disp{font-family:var(--display);font-weight:400}
+.ltr{direction:ltr;unicode-bidi:isolate}
 
-.topbar{display:flex;justify-content:flex-end;margin-bottom:24px}
+/* top */
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.top .brand{min-width:0}
+.brand{font-weight:900;font-size:17px}
+.top-r{display:flex;align-items:center;gap:8px}
+.pill{font-size:12px;font-weight:800;color:var(--bg);background:var(--ink);border-radius:999px;padding:4px 12px;white-space:nowrap}
+@media (max-width:400px){html[lang="en"] .pill,html[lang="hi"] .pill{display:none}}
 .lang{position:relative}
-.lang-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid var(--chip);background:var(--surface);color:var(--accent);cursor:pointer;padding:0}
-.lang-btn svg{width:22px;height:22px}
-.lang-btn[aria-expanded="true"]{border-color:var(--accent)}
-.langs{position:absolute;top:52px;inset-inline-end:0;z-index:10;min-width:170px;margin:0;padding:6px;list-style:none;background:var(--surface);border:1px solid var(--chip);border-radius:16px;box-shadow:0 12px 32px rgba(0,0,0,.5)}
-.langs[hidden]{display:none}
-.langs button{width:100%;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 14px;border:0;border-radius:10px;background:transparent;color:var(--text-2);font-size:16px;font-weight:500;cursor:pointer;text-align:start}
-.langs button:hover{background:#24282C}
-.langs button[lang="ar"],.langs button[lang="ur"]{font-family:'IBM Plex Sans Arabic',sans-serif}
-.langs button[lang="en"]{font-family:'Readex Pro',sans-serif}
+.lang-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--amber);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.lang-btn svg{width:21px;height:21px}
+.lang-btn[aria-expanded="true"]{border-color:var(--amber)}
+.langs{position:absolute;top:52px;inset-inline-end:0;z-index:30;min-width:170px;margin:0;padding:6px;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.langs button{width:100%;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 14px;border:0;border-radius:10px;background:transparent;color:var(--ink);font-size:16px;font-weight:600;cursor:pointer;text-align:start}
+.langs button:hover{background:var(--card-2)}
+.langs button[lang="ar"]{font-family:'Cairo',sans-serif}
+.langs button[lang="en"]{font-family:'Cairo',sans-serif}
 .langs button[lang="hi"]{font-family:'Noto Sans Devanagari',sans-serif}
-.langs button[aria-pressed="true"]{color:var(--accent);font-weight:600}
-.langs button[aria-pressed="true"]::after{content:"✓";font-family:'Readex Pro',sans-serif}
+.langs button[lang="ur"]{font-family:'Noto Naskh Arabic',serif}
+.langs button[aria-pressed="true"]{color:var(--amber);font-weight:800}
+.langs button[aria-pressed="true"]::after{content:"✓"}
 
-header{display:flex;flex-direction:column;gap:10px;margin-bottom:44px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{font-family:var(--display);font-weight:600;font-size:20px}
-.pill{font-size:14px;font-weight:500;color:var(--on-accent);background:var(--accent);padding:6px 14px;border-radius:999px}
-.bar{width:64px;height:5px;background:var(--accent);border-radius:3px;margin-top:20px}
-h1{margin:0;font-family:var(--display);font-weight:700;font-size:clamp(38px,10vw,60px);line-height:1.2}
-.sub{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;color:var(--muted);font-size:18px}
-.lic{display:inline-flex;align-items:center;gap:6px;padding:4px 12px 4px 10px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);font-size:14px;font-weight:600}
-.lic svg{width:18px;height:18px;flex-shrink:0}
+/* hero */
+.hero{display:flex;flex-direction:column;gap:8px}
+.lic{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--mint);border:1px solid rgba(70,217,168,.45);border-radius:999px;padding:3px 12px}
+.lic svg{width:16px;height:16px;flex-shrink:0}
+.hero h1{margin:6px 0 0;font-size:clamp(52px,15vw,72px);line-height:1.05}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero .tag{margin:0;font-size:clamp(25px,7vw,34px);line-height:1.2;background:linear-gradient(90deg,var(--coral),var(--amber) 55%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent;align-self:flex-start}
+html[dir="rtl"] .hero .tag{background-image:linear-gradient(270deg,var(--coral),var(--amber) 55%,var(--mint))}
+.hero .sub{margin:2px 0 0;color:var(--muted);font-size:15px;font-weight:600}
 
-section{margin-bottom:40px}
-h2{margin:0 0 6px;font-family:var(--display);font-weight:600;font-size:28px;color:var(--accent)}
-.lead{color:var(--muted);font-size:16px;margin:0 0 14px}
-.h-link{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:inherit}
-.h-link svg{width:24px;height:24px}
+/* body map + battery */
+.map{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:12px}
+.map-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.map-h h2{margin:0;font-size:19px;font-weight:900}
+.map-h span{font-size:12px;color:var(--muted)}
+.stage{display:grid;grid-template-columns:1fr 72px;gap:14px;align-items:center}
+.fig svg{display:block;width:100%;max-width:220px;height:auto;margin-inline:auto}
+.fig .zone{fill:url(#zg);opacity:0;transition:opacity .35s}
+.fig .pt{fill:var(--coral);opacity:.18;transition:opacity .35s}
+.map[data-z="upper"] .z-up,.map[data-z="full"] .z-up,.map[data-z="deep"] .z-up{opacity:1}
+.map[data-z="lower"] .z-lo,.map[data-z="full"] .z-lo,.map[data-z="deep"] .z-lo{opacity:1}
+.map[data-z="upper"] .p-up,.map[data-z="lower"] .p-lo,.map[data-z="full"] .pt,.map[data-z="deep"] .pt{opacity:1;animation:glow 1.8s ease-in-out infinite}
+@keyframes glow{0%,100%{r:4.2}50%{r:6}}
+.bat-w{display:flex;flex-direction:column;align-items:center;gap:6px}
+.bat{position:relative;width:58px;height:150px;border:3px solid var(--ink);border-radius:13px;padding:4px;display:flex;align-items:flex-end;margin-top:8px}
+.bat::before{content:"";position:absolute;top:-11px;left:50%;width:24px;height:7px;margin-left:-12px;background:var(--ink);border-radius:3px 3px 0 0}
+.bat .fill{width:100%;height:50%;border-radius:8px;background:linear-gradient(0deg,var(--coral),var(--amber) 55%,var(--mint));background-size:100% 136px;background-position:bottom;transition:height .7s cubic-bezier(.2,.8,.2,1)}
+.bat-p{font-weight:900;font-size:20px;line-height:1;font-family:'Cairo',sans-serif}
+.bat-l{font-size:11px;color:var(--muted);text-align:center;line-height:1.35}
+.zones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.zones button{min-height:60px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:6px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card-2);color:var(--ink);cursor:pointer;font-family:var(--body);text-align:start}
+.zones button span{font-size:14px;font-weight:800;line-height:1.35}
+.zones button b{font-size:13px;font-weight:700;color:var(--muted)}
+.zones button[aria-pressed="true"]{border:2px solid var(--amber);background:rgba(255,179,74,.10)}
+.zones button[aria-pressed="true"] b{color:var(--amber)}
+.pick{display:flex;flex-direction:column;gap:10px;border-top:1px dashed var(--line);padding-top:12px}
+.pick-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.pick-row h3{margin:0;font-size:20px;font-weight:900;line-height:1.35}
+.pick-row .pr{font-family:'Lalezar','Cairo',sans-serif;font-size:42px;line-height:1;white-space:nowrap}
+.pick-row .pr small{font-family:var(--body);font-size:13px;font-weight:700;color:var(--muted)}
+.pick p{margin:0;font-size:14px;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tools li{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:var(--bg)}
+.tools svg{width:16px;height:16px;color:var(--amber);flex-shrink:0}
+.book{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:900;font-size:16px;text-decoration:none}
+.book:hover{background:#FFFFFF}
+
+/* sections */
+.sec{display:flex;flex-direction:column;gap:12px}
+.sec-h{display:flex;align-items:center;justify-content:space-between;gap:8px 10px;flex-wrap:wrap}
+.sec-h h2{margin:0;font-size:32px;line-height:1.15}
+.note-pill{font-size:12px;font-weight:800;color:var(--amber);border:1px solid rgba(255,179,74,.45);border-radius:999px;padding:3px 11px}
+.rows{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.row h3{margin:0;font-size:16px;font-weight:800;line-height:1.4}
+.row .pr{font-family:'Lalezar','Cairo',sans-serif;font-size:28px;line-height:1;white-space:nowrap}
+.row .pr small{font-family:var(--body);font-size:12px;font-weight:700;color:var(--muted)}
+.meter{grid-column:1 / -1;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.meter i{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden;display:block}
+.meter i b{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--coral),var(--amber) 55%,var(--mint));background-size:calc(100% / var(--w)) 100%;background-position:left}
+html[dir="rtl"] .meter i b{background-image:linear-gradient(270deg,var(--coral),var(--amber) 55%,var(--mint));background-position:right}
+
+/* wet hijama */
+.wet{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.wet h2{margin:0;font-size:30px;line-height:1.15}
+.wet > p{margin:-4px 0 0;font-size:14px;color:var(--muted)}
+.wt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.wt > div{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.wt h3{margin:0;font-size:15px;font-weight:800}
+.wt .dots{display:flex;flex-wrap:wrap;gap:4px}
+.wt .dots i{width:11px;height:11px;border-radius:50%;background:var(--coral);box-shadow:0 0 6px rgba(255,107,79,.7)}
+.wt .pr{font-family:'Lalezar','Cairo',sans-serif;font-size:30px;line-height:1}
+.wt .pr small{font-family:var(--body);font-size:12px;font-weight:700;color:var(--muted)}
+.wt .m{font-size:12px;color:var(--muted)}
+.wt a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;border:1px solid var(--line);font-size:14px;font-weight:800;text-decoration:none;margin-top:auto}
+.wt a:hover{border-color:var(--amber);color:var(--amber)}
 @property --fuse{syntax:'<angle>';inherits:false;initial-value:0deg}
 @keyframes fuse{to{--fuse:360deg}}
-.more{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;margin:4px 0 18px;padding:12px 18px;border-radius:14px;text-decoration:none;font-size:15px;font-weight:600;color:var(--text);
-  border:2px solid transparent;
-  background:linear-gradient(var(--surface),var(--surface)) padding-box,
-             conic-gradient(from var(--fuse),var(--chip) 0 62%,#FF6A1F 80%,#FFC93C 92%,#FFFFFF 99%,var(--chip) 100%) border-box;
-  animation:fuse 2.4s linear infinite}
-.more::before{content:"";position:absolute;inset:-3px;border-radius:16px;z-index:-1;pointer-events:none;
-  background:conic-gradient(from var(--fuse),transparent 0 70%,#FF6A1F 84%,#FFE27A 96%,transparent 100%);
-  filter:blur(9px);opacity:.85;animation:fuse 2.4s linear infinite}
-.more svg{width:20px;height:20px;flex-shrink:0;color:var(--accent)}
-.more:hover{color:var(--accent)}
-@media (prefers-reduced-motion:reduce){.more,.more::before{animation:none}}
-html[dir="rtl"] .h-link svg,html[dir="rtl"] .more svg{transform:scaleX(-1)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
-.chips li{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--text-2);border:1px solid var(--chip);border-radius:999px;padding:6px 14px}
-.chips svg{width:20px;height:20px;flex-shrink:0;color:var(--accent)}
+.guide{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;padding:10px 16px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px;
+  border:2px solid transparent;background:linear-gradient(var(--card-2),var(--card-2)) padding-box,conic-gradient(from var(--fuse),var(--line) 0 62%,var(--coral) 80%,var(--amber) 92%,#fff 99%,var(--line) 100%) border-box;animation:fuse 2.4s linear infinite}
+.guide::before{content:"";position:absolute;inset:-3px;border-radius:16px;z-index:-1;pointer-events:none;background:conic-gradient(from var(--fuse),transparent 0 70%,var(--coral) 84%,var(--amber) 96%,transparent 100%);filter:blur(9px);opacity:.8;animation:fuse 2.4s linear infinite}
+.guide svg{width:20px;height:20px;color:var(--amber);flex-shrink:0}
+html[dir="rtl"] .guide svg{transform:scaleX(-1)}
 
-.rows{border-top:1px solid var(--line)}
-.row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
-.row .info{display:flex;flex-direction:column;gap:2px;min-width:0}
-.row .name{font-family:var(--display);font-weight:600;font-size:22px}
-.row .desc{color:var(--text-2);font-size:16px}
-.row .meta{color:var(--muted-2);font-size:14px}
-.row .side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex-shrink:0}
-.price{display:flex;align-items:baseline;gap:6px}
-.price b{font-family:'Readex Pro',sans-serif;font-weight:700;font-size:36px;color:var(--accent);line-height:1}
-.price span{font-size:14px;color:var(--muted-2)}
-.book{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;font-size:14px;font-weight:600;text-decoration:none;color:var(--accent);border:1px solid var(--accent);border-radius:999px}
-.book:hover{background:var(--accent);color:var(--on-accent)}
+/* transport notice */
+.notice{display:flex;align-items:flex-start;gap:10px;margin:0;padding:12px 14px;border-radius:14px;background:rgba(255,179,74,.08);border:1px solid var(--amber);font-size:14px}
+.notice svg{width:22px;height:22px;flex-shrink:0;color:var(--amber)}
+.notice b{color:var(--amber)}
 
-.alert{display:flex;align-items:flex-start;gap:12px;margin:0 0 40px;padding:16px 18px;border-radius:16px;background:var(--warn-bg);border:1px solid var(--warn);color:var(--text)}
-.alert svg{width:26px;height:26px;flex-shrink:0;color:var(--warn);margin-top:1px}
-.alert strong{display:block;color:var(--warn);font-family:var(--display);font-weight:600;font-size:16px}
-.alert p{margin:2px 0 0;font-size:16px}
+/* power-bank tickets */
+.tk{position:relative;display:grid;grid-template-columns:1fr 88px;border-radius:18px;background:var(--card);border:1px solid var(--line);
+  -webkit-mask:radial-gradient(circle 10px at calc(100% - 88px) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 10px at calc(100% - 88px) 100%,transparent 98%,#000) bottom/100% 51% no-repeat;
+          mask:radial-gradient(circle 10px at calc(100% - 88px) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 10px at calc(100% - 88px) 100%,transparent 98%,#000) bottom/100% 51% no-repeat}
+html[dir="rtl"] .tk{
+  -webkit-mask:radial-gradient(circle 10px at 88px 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 10px at 88px 100%,transparent 98%,#000) bottom/100% 51% no-repeat;
+          mask:radial-gradient(circle 10px at 88px 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 10px at 88px 100%,transparent 98%,#000) bottom/100% 51% no-repeat}
+.tk.best{background:linear-gradient(160deg,#21262F,#1A2A26);border:2px solid var(--mint)}
+.tk .main{padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.tk .kind{font-size:12px;font-weight:800;color:var(--amber)}
+.tk.best .kind{color:var(--mint)}
+.tk .nm{font-size:18px;font-weight:900;margin-top:-6px}
+.cells{display:flex;gap:4px}
+.cells i{flex:1;height:16px;border-radius:4px;background:linear-gradient(180deg,var(--amber),var(--coral))}
+.cells i.free{background:var(--mint);box-shadow:0 0 10px var(--mint);animation:blink 1.6s steps(1) infinite}
+@keyframes blink{50%{opacity:.25}}
+.tk .pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.tk .pr b{font-family:'Lalezar','Cairo',sans-serif;font-weight:400;font-size:40px;line-height:1}
+.tk .pr span{font-size:13px;color:var(--muted)}
+.tk .pr s{font-size:15px;color:var(--muted);text-decoration-color:var(--coral);text-decoration-thickness:2px}
+.tk .meta{font-size:13px;color:var(--muted)}
+.tk .meta u{text-decoration:none;color:var(--ink);font-weight:800}
+.tk .stub{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.1;text-align:center;border-inline-start:2px dashed var(--line);padding:8px 4px}
+.tk .stub small{font-size:12px;font-weight:800;color:var(--muted)}
+.tk .stub b{font-family:'Lalezar','Cairo',sans-serif;font-weight:400;font-size:36px;color:var(--amber)}
+.tk.best .stub b{color:var(--mint)}
+.tk .rib{position:absolute;top:10px;inset-inline-end:98px;font-size:11px;font-weight:900;color:var(--bg);background:var(--mint);border-radius:999px;padding:2px 10px}
+.tk .buy{display:inline-flex;align-self:flex-start;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:800;text-decoration:none}
+.tk .buy:hover{border-color:var(--amber);color:var(--amber)}
+.tk.best .buy{background:var(--mint);color:var(--bg);border-color:var(--mint)}
 
-.packs-head{display:flex;flex-direction:column;gap:2px;margin-bottom:16px}
-.packs-head h2{display:flex;align-items:center;gap:10px;margin:0}
-.packs-head h2{flex-wrap:wrap}
-.packs-head h2 svg{width:30px;height:30px;flex-shrink:0}
-.pk-note{font-family:var(--body);font-size:14px;font-weight:600;color:var(--warn);background:var(--warn-bg);border:1px solid var(--warn);border-radius:999px;padding:3px 12px}
-.packs-head .lead{margin:0}
-.packs{display:grid;grid-template-columns:1fr;gap:14px}
-@media (min-width:560px){.packs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.pack{border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:6px}
-.pack.outline{border:2px solid var(--accent);background:var(--surface)}
-.pack.filled{background:var(--accent);color:var(--on-accent)}
-.badge{align-self:flex-start;font-size:13px;font-weight:600;border-radius:999px;padding:4px 12px}
-.outline .badge{color:var(--accent);border:1px solid var(--accent)}
-.filled .badge{color:var(--accent);background:var(--on-accent)}
-.pack .pname{font-family:var(--display);font-weight:600;font-size:22px;margin-top:6px}
-.pack .pprice{display:flex;align-items:baseline;gap:8px}
-.pack .pprice b{font-family:'Readex Pro',sans-serif;font-weight:700;font-size:44px;line-height:1.1}
-.outline .pprice b{color:var(--accent)}
-.pack .pprice span,.pack .pprice s{font-size:15px}
-.outline .pprice span{color:var(--muted-2)}
-.outline .pprice s{color:#8A8F8B}
-.pack .valid{font-size:14px;color:var(--muted)}
-.filled .pprice span{color:var(--on-accent-2)}
-.filled .pprice s{color:#3D4410}
-.pack.filled .valid{color:var(--on-accent);font-weight:600}
-.pack .book{margin-top:10px;align-self:stretch}
-.filled .book{color:var(--on-accent);border-color:var(--on-accent)}
-.filled .book:hover{background:var(--on-accent);color:var(--accent)}
-
-footer{border-top:1px solid var(--line);padding-top:24px;display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between}
-footer a{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-family:'Readex Pro',sans-serif;font-weight:600;font-size:18px}
-footer svg{width:30px;height:30px;flex-shrink:0}
-
-.cta{position:fixed;inset-inline:16px;bottom:16px;max-width:648px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:999px;background:#25D366;color:#062E16;font-family:var(--display);font-weight:700;font-size:19px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+/* footer */
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;border-top:1px solid var(--line);padding-top:18px}
+footer a{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-weight:800;font-size:17px;font-family:'Cairo',sans-serif}
+footer svg{width:28px;height:28px;flex-shrink:0}
+.cta{position:fixed;inset-inline:16px;bottom:14px;max-width:488px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:999px;background:var(--wa);color:#05301A;font-weight:900;font-size:18px;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.5);z-index:10}
 .cta:hover{background:#2EE875}
-.cta svg{width:28px;height:28px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.cta svg{width:26px;height:26px;flex-shrink:0}
+
+@media (prefers-reduced-motion:reduce){.fig .pt,.cells i.free,.guide,.guide::before{animation:none}.bat .fill{transition:none}}
 </style>
 </head>
 <body>
 <main class="wrap">
 
-<div class="topbar">
-  <div class="lang">
-    <button type="button" class="lang-btn" aria-label="Language / اللغة" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
-    </button>
-    <ul class="langs" id="langMenu" hidden>
-      <li><button type="button" lang="ar" data-set="ar" aria-pressed="true">العربية</button></li>
-      <li><button type="button" lang="en" data-set="en" aria-pressed="false">English</button></li>
-      <li><button type="button" lang="hi" data-set="hi" aria-pressed="false">हिन्दी</button></li>
-      <li><button type="button" lang="ur" data-set="ur" aria-pressed="false">اردو</button></li>
-    </ul>
-  </div>
-</div>
-
-<header>
   <div class="top">
-    <div class="brand" data-i="brand">كابتن أحمد ماهر</div>
-    <div class="pill" data-i="pill">جلسات منزلية برايفت</div>
-  </div>
-  <div class="bar"></div>
-  <h1 data-i="title">الاستشفاء الرياضي</h1>
-  <div class="sub"><span class="lic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span data-i="lic">حاصل على ترخيص من الجهات المصرية</span></span><span data-i="sub">مساج رياضي وحجامة · خبرة منذ 2017</span></div>
-</header>
-
-<section aria-labelledby="sports">
-  <h2 id="sports" data-i="sportsH">الجلسات الرياضية</h2>
-  <p class="lead" data-i="sportsLead">كل جلسة شاملة جميع الأدوات:</p>
-  <ul class="chips">
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg><span data-i="tOil">مساج بالزيوت</span></li>
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13c4-5 10-8 17-8.5l1 2.5c-6 1.5-11 4.5-15 8.5z"/><path d="M4 19.5h3.5"/><path d="M10 19.5h3.5"/><path d="M16 19.5h3.5"/></svg><span data-i="tIastm">أدوات IASTM</span></li>
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h10a3 3 0 0 1 0 6H6z"/><path d="M6 7.5H3v3h3"/><path d="M11 12v8h3.5v-8"/></svg><span data-i="tGun">مسدسات المساج</span></li>
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20c0-6 2.5-10 6-10s6 4 6 10"/><path d="M4 20h16"/><path d="M12 2.5c1.2 1.4 1.8 2.4 1.8 3.4a1.8 1.8 0 0 1-3.6 0c0-1 .6-2 1.8-3.4z"/></svg><span data-i="tFire">حجامة نارية</span></li>
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14c0-4.5 2.2-8 5-8s5 3.5 5 8"/><path d="M5 14h14"/><path d="M4 19.5h16"/><path d="M6.5 17 4 19.5 6.5 22"/><path d="M17.5 17 20 19.5 17.5 22"/></svg><span data-i="tSlide">حجامة متزحلقة</span></li>
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v5a7 7 0 0 0 14 0V5"/><path d="M3.5 5h3"/><path d="M17.5 5h3"/><path d="M9 15.5l-.5 2"/><path d="M15 15.5l.5 2"/></svg><span data-i="tBreo">جهاز الرقبة Breo</span></li>
-  </ul>
-  <div class="rows">
-    <div class="row">
-      <div class="info">
-        <div class="name" data-i="s1">جلسة مركزة</div>
-        <div class="desc" data-i="s1d">Upper Body أو Lower Body</div>
-        <div class="meta" data-i="s1m">نصف الجسم كاملًا، وليست عضلة واحدة · لا تقل عن 60 دقيقة</div>
-      </div>
-      <div class="side">
-        <div class="price"><b>200</b><span data-i="aed">درهم</span></div>
-        <a class="book" href="https://wa.me/971562723518" data-wa="s1" data-price="200" data-i="book">احجز</a>
-      </div>
-    </div>
-    <div class="row">
-      <div class="info">
-        <div class="name" data-i="s2">جلسة كاملة</div>
-        <div class="desc" data-i="s2d">الجسم كله</div>
-        <div class="meta" data-i="m90">لا تقل عن 90 دقيقة</div>
-      </div>
-      <div class="side">
-        <div class="price"><b>300</b><span data-i="aed">درهم</span></div>
-        <a class="book" href="https://wa.me/971562723518" data-wa="s2" data-price="300" data-i="book">احجز</a>
-      </div>
-    </div>
-    <div class="row">
-      <div class="info">
-        <div class="name" data-i="s3">جلسة استشفاء عميق</div>
-        <div class="desc" data-i="s3d">للرياضيين، وبعد البطولات والمجهود العالي</div>
-        <div class="meta" data-i="m120">لا تقل عن 120 دقيقة</div>
-      </div>
-      <div class="side">
-        <div class="price"><b>400</b><span data-i="aed">درهم</span></div>
-        <a class="book" href="https://wa.me/971562723518" data-wa="s3" data-price="400" data-i="book">احجز</a>
+    <span class="brand" data-i="brand">كابتن أحمد ماهر</span>
+    <div class="top-r">
+      <span class="pill" data-i="pill">جلسات منزلية برايفت</span>
+      <div class="lang">
+        <button type="button" class="lang-btn" aria-label="Language / اللغة" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        </button>
+        <ul class="langs" id="langMenu" hidden>
+          <li><button type="button" lang="ar" data-set="ar" aria-pressed="true">العربية</button></li>
+          <li><button type="button" lang="en" data-set="en" aria-pressed="false">English</button></li>
+          <li><button type="button" lang="hi" data-set="hi" aria-pressed="false">हिन्दी</button></li>
+          <li><button type="button" lang="ur" data-set="ur" aria-pressed="false">اردو</button></li>
+        </ul>
       </div>
     </div>
   </div>
-</section>
 
-<section aria-labelledby="wet">
-  <h2 id="wet"><a class="h-link" href="hijama.html"><span data-i="wetH">الحجامة الرطبة</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a></h2>
-  <p class="lead" data-i="wetLead">شاملة تدليك استرخائي وحجامة متزحلقة لمدة 20 دقيقة</p>
-  <a class="more" href="hijama.html"><span data-i="more">دليل الحجامة الكامل: الاستعداد والعناية بعد الجلسة</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
-  <ul class="chips">
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14c0-5 2.5-9 6-9s6 4 6 9"/><path d="M4 14h16"/><path d="M12 16.5c1.2 1.5 1.8 2.5 1.8 3.4a1.8 1.8 0 0 1-3.6 0c0-.9.6-1.9 1.8-3.4z"/></svg><span data-i="tWet">حجامة رطبة</span></li>
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg><span data-i="tRelax">تدليك استرخائي</span></li>
-    <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14c0-4.5 2.2-8 5-8s5 3.5 5 8"/><path d="M5 14h14"/><path d="M4 19.5h16"/><path d="M6.5 17 4 19.5 6.5 22"/><path d="M17.5 17 20 19.5 17.5 22"/></svg><span data-i="tSlide">حجامة متزحلقة</span></li>
-  </ul>
-  <div class="rows">
-    <div class="row">
-      <div class="info">
-        <div class="name" data-i="w1">أساسية · لحد 9 كاسات</div>
-        <div class="meta" data-i="m40">لا تقل عن 40 دقيقة</div>
+  <header class="hero">
+    <span class="lic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span data-i="lic">حاصل على ترخيص من الجهات المصرية</span></span>
+    <h1 class="disp"><span data-i="h1a">فين</span> <em data-i="h1b">الوجع؟</em></h1>
+    <p class="tag disp" data-i="tag">واحنا نشحن جسمك من جديد</p>
+    <p class="sub" data-i="sub">مساج رياضي وحجامة · خبرة منذ 2017</p>
+  </header>
+
+  <!-- interactive body map + battery -->
+  <section class="map" id="map" data-z="upper" aria-labelledby="mapT">
+    <div class="map-h"><h2 id="mapT" data-i="mapT">اختار المنطقة</h2><span data-i="mapHint">اضغط على اختيار تحت</span></div>
+    <div class="stage">
+      <div class="fig" aria-hidden="true">
+        <svg viewBox="0 0 150 200">
+          <defs><radialGradient id="zg"><stop offset="0" stop-color="#FF6B4F" stop-opacity=".55"/><stop offset="1" stop-color="#FF6B4F" stop-opacity="0"/></radialGradient></defs>
+          <ellipse class="zone z-up" cx="75" cy="72" rx="62" ry="44"/>
+          <ellipse class="zone z-lo" cx="75" cy="152" rx="56" ry="52"/>
+          <g fill="none" stroke="#F6F1E9" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+            <circle cx="75" cy="20" r="13"/>
+            <path d="M68 33v7M82 33v7"/>
+            <path d="M40 48c8-6 22-8 35-8s27 2 35 8l8 34-10 4-6-24-2 40c-2 8-2 14 0 22H50c2-8 2-14 0-22l-2-40-6 24-10-4z"/>
+            <path d="M50 120l-4 70h20l9-50 9 50h20l-4-70"/>
+            <path d="M75 46v62" stroke-dasharray="3 4" opacity=".45"/>
+          </g>
+          <g>
+            <circle class="pt p-up" cx="58" cy="58" r="4.2"/><circle class="pt p-up" cx="92" cy="58" r="4.2"/>
+            <circle class="pt p-up" cx="62" cy="76" r="4.2"/><circle class="pt p-up" cx="88" cy="76" r="4.2"/>
+            <circle class="pt p-up" cx="66" cy="94" r="4.2"/><circle class="pt p-up" cx="84" cy="94" r="4.2"/>
+            <circle class="pt p-lo" cx="63" cy="112" r="4.2"/><circle class="pt p-lo" cx="87" cy="112" r="4.2"/>
+            <circle class="pt p-lo" cx="58" cy="148" r="4.2"/><circle class="pt p-lo" cx="92" cy="148" r="4.2"/>
+            <circle class="pt p-lo" cx="57" cy="172" r="4.2"/><circle class="pt p-lo" cx="93" cy="172" r="4.2"/>
+          </g>
+        </svg>
       </div>
-      <div class="side">
-        <div class="price"><b>230</b><span data-i="aed">درهم</span></div>
-        <a class="book" href="https://wa.me/971562723518" data-wa="w1" data-price="230" data-i="book">احجز</a>
+      <div class="bat-w">
+        <div class="bat" role="img" aria-labelledby="pct batL"><div class="fill" id="fill"></div></div>
+        <span class="bat-p" id="pct">50%</span>
+        <span class="bat-l" id="batL" data-i="batL">شحن جسمك بعد الجلسة</span>
       </div>
     </div>
-    <div class="row">
-      <div class="info">
-        <div class="name" data-i="w2">شاملة · لحد 15 كاسة</div>
-        <div class="meta" data-i="m60">لا تقل عن 60 دقيقة</div>
+    <div class="zones" role="group" aria-labelledby="mapT">
+      <button type="button" data-z="upper" aria-pressed="true"><span data-i="zUpper">الجزء العلوي</span><b><span class="ltr">200</span> <span data-i="aed">درهم</span></b></button>
+      <button type="button" data-z="lower" aria-pressed="false"><span data-i="zLower">الجزء السفلي</span><b><span class="ltr">200</span> <span data-i="aed">درهم</span></b></button>
+      <button type="button" data-z="full" aria-pressed="false"><span data-i="zFull">الجسم كله</span><b><span class="ltr">300</span> <span data-i="aed">درهم</span></b></button>
+      <button type="button" data-z="deep" aria-pressed="false"><span data-i="zDeep">استشفاء عميق</span><b><span class="ltr">400</span> <span data-i="aed">درهم</span></b></button>
+    </div>
+    <div class="pick" aria-live="polite">
+      <div class="pick-row"><h3 id="pName">جلسة مركزة · علوي</h3><span class="pr"><span id="pPrice">200</span> <small data-i="aed">درهم</small></span></div>
+      <p id="pInfo"></p>
+      <ul class="tools" aria-label="tools">
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/></svg><span data-i="tOil">مساج بالزيوت</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13c4-5 10-8 17-8.5l1 2.5c-6 1.5-11 4.5-15 8.5z"/><path d="M4 19.5h3.5"/><path d="M10 19.5h3.5"/><path d="M16 19.5h3.5"/></svg><span data-i="tIastm">أدوات IASTM</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h10a3 3 0 0 1 0 6H6z"/><path d="M6 7.5H3v3h3"/><path d="M11 12v8h3.5v-8"/></svg><span data-i="tGun">مسدسات المساج</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20c0-6 2.5-10 6-10s6 4 6 10"/><path d="M4 20h16"/><path d="M12 2.5c1.2 1.4 1.8 2.4 1.8 3.4a1.8 1.8 0 0 1-3.6 0c0-1 .6-2 1.8-3.4z"/></svg><span data-i="tFire">حجامة نارية</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14c0-4.5 2.2-8 5-8s5 3.5 5 8"/><path d="M5 14h14"/><path d="M4 19.5h16"/><path d="M6.5 17 4 19.5 6.5 22"/><path d="M17.5 17 20 19.5 17.5 22"/></svg><span data-i="tSlide">حجامة متزحلقة</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v5a7 7 0 0 0 14 0V5"/><path d="M3.5 5h3"/><path d="M17.5 5h3"/></svg><span data-i="tBreo">جهاز الرقبة Breo</span></li>
+      </ul>
+      <a class="book" id="pBook" href="https://wa.me/971562723518" data-i="bookThis">احجز الجلسة دي</a>
+    </div>
+  </section>
+
+  <!-- all sessions -->
+  <section class="sec" aria-labelledby="allT">
+    <div class="sec-h"><h2 class="disp" id="allT" data-i="allT">كل الجلسات الرياضية</h2><span class="note-pill" data-i="allNote">شاملة كل الأدوات</span></div>
+    <div class="rows">
+      <div class="row"><h3 data-i="r1">جلسة مركزة · علوي أو سفلي</h3><span class="pr"><span class="ltr">200</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m60">60+ دقيقة</span><i style="--w:.5"><b style="width:50%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">50%</span></span></div></div>
+      <div class="row"><h3 data-i="r2">جلسة كاملة · الجسم كله</h3><span class="pr"><span class="ltr">300</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m90">90+ دقيقة</span><i style="--w:.8"><b style="width:80%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">80%</span></span></div></div>
+      <div class="row"><h3 data-i="r3">استشفاء عميق · للرياضيين</h3><span class="pr"><span class="ltr">400</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m120">120+ دقيقة</span><i style="--w:1"><b style="width:100%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">100%</span></span></div></div>
+    </div>
+  </section>
+
+  <!-- wet hijama -->
+  <section class="wet" aria-labelledby="wetT">
+    <h2 class="disp" id="wetT" data-i="wetT">الحجامة الرطبة</h2>
+    <p data-i="wetLead">شاملة تدليك استرخائي وحجامة متزحلقة لمدة 20 دقيقة</p>
+    <div class="wt">
+      <div><h3 data-i="w1">أساسية</h3><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="m" data-i="w1m">لحد 9 كاسات · 40+ دقيقة</span><span class="pr"><span class="ltr">230</span> <small data-i="aed">درهم</small></span><a href="https://wa.me/971562723518" data-wa="w1" data-price="230" data-i="book">احجز</a></div>
+      <div><h3 data-i="w2">شاملة</h3><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="m" data-i="w2m">لحد 15 كاسة · 60+ دقيقة</span><span class="pr"><span class="ltr">300</span> <small data-i="aed">درهم</small></span><a href="https://wa.me/971562723518" data-wa="w2" data-price="300" data-i="book">احجز</a></div>
+    </div>
+    <a class="guide" href="hijama.html"><span data-i="guide">دليل الحجامة الكامل والاستبيان قبل الحجز</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
+  </section>
+
+  <p class="notice" role="note"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg><span><b data-i="noticeB">تنبيه:</b> <span data-i="notice">الأسعار غير شاملة مواصلات التنقل، وتختلف حسب المسافة.</span></span></p>
+
+  <!-- packages -->
+  <section class="sec" aria-labelledby="pkT" style="gap:14px">
+    <div class="sec-h"><h2 class="disp" id="pkT" data-i="pkT">باور بانك</h2><span class="note-pill" data-i="pkNote">الباقات · غير شاملة الحجامة الرطبة</span></div>
+    <div class="tk">
+      <div class="main">
+        <span class="kind" data-i="k1">باقة · 4 جلسات كاملة</span>
+        <span class="nm" data-i="k1n">شحن كل أسبوع</span>
+        <div class="cells" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="pr"><b class="ltr">1000</b><span data-i="aed">درهم</span><s class="ltr">1200</s></div>
+        <span class="meta"><span data-i="k1m1">الجلسة بـ</span> <u class="ltr">250</u> <span data-i="k1m2">بدل 300 · صلاحية 6 أسابيع</span></span>
+        <a class="buy" href="https://wa.me/971562723518" data-wa="p1" data-price="1000" data-i="buy">اشترك في الباقة</a>
       </div>
-      <div class="side">
-        <div class="price"><b>300</b><span data-i="aed">درهم</span></div>
-        <a class="book" href="https://wa.me/971562723518" data-wa="w2" data-price="300" data-i="book">احجز</a>
+      <div class="stub"><small data-i="save">وفّر</small><b class="ltr">200</b><small data-i="aed">درهم</small></div>
+    </div>
+    <div class="tk best">
+      <span class="rib" data-i="best">الأكثر توفيرًا</span>
+      <div class="main">
+        <span class="kind" data-i="k2">باقة · 8 جلسات كاملة</span>
+        <span class="nm" data-i="k2n">شحن كامل</span>
+        <div class="cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="free"></i></div>
+        <div class="pr"><b class="ltr">1900</b><span data-i="aed">درهم</span><s class="ltr">2400</s></div>
+        <span class="meta"><u data-i="k2m1">الجلسة الثامنة مجانًا + خصم 200 درهم</u> · <span data-i="k2m2">صلاحية 12 أسبوعًا</span></span>
+        <a class="buy" href="https://wa.me/971562723518" data-wa="p2" data-price="1900" data-i="buy">اشترك في الباقة</a>
       </div>
+      <div class="stub"><small data-i="save">وفّر</small><b class="ltr">500</b><small data-i="aed">درهم</small></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<div class="alert" role="note">
-  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg>
-  <div>
-    <strong data-i="alertT">تنبيه</strong>
-    <p data-i="alert">الأسعار غير شاملة مواصلات التنقل، وتختلف حسب المسافة.</p>
-  </div>
-</div>
-
-<section aria-labelledby="packs">
-  <div class="packs-head">
-    <h2 id="packs"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8"/><path d="M12 8v12"/><path d="M12 8c-1.5-3-5-3.5-5-1.2C7 8 9.5 8 12 8z"/><path d="M12 8c1.5-3 5-3.5 5-1.2C17 8 14.5 8 12 8z"/></svg><span data-i="packsH">الباقات</span><span class="pk-note" data-i="pkNote">غير شاملة الحجامة الرطبة</span></h2>
-    <p class="lead" data-i="packsLead">جلسات كاملة بسعر أوفر</p>
-  </div>
-  <div class="packs">
-    <div class="pack outline">
-      <div class="badge" data-i="p1b">وفّر 200 درهم</div>
-      <div class="pname" data-i="p1">4 جلسات كاملة</div>
-      <div class="pprice"><b>1000</b><span data-i="aed">درهم</span><s>1200</s></div>
-      <div class="valid" data-i="p1v">صلاحية 6 أسابيع من أول جلسة</div>
-      <a class="book" href="https://wa.me/971562723518" data-wa="p1" data-price="1000" data-i="sub2">اشترك في الباقة</a>
-    </div>
-    <div class="pack filled">
-      <div class="badge" data-i="p2b">الأكثر توفيرًا · وفّر 300 درهم</div>
-      <div class="pname" data-i="p2">8 جلسات كاملة</div>
-      <div class="pprice"><b>2100</b><span data-i="aed">درهم</span><s>2400</s></div>
-      <div class="valid" data-i="p2v">صلاحية 12 أسبوعًا من أول جلسة</div>
-      <a class="book" href="https://wa.me/971562723518" data-wa="p2" data-price="2100" data-i="sub2">اشترك في الباقة</a>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <a href="https://wa.me/971562723518" data-wa="ask">
-    <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#FFFFFF" d="M9.2 7.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.3 3.6 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2z"/></svg>
-    <span dir="ltr">056 272 3518</span>
-  </a>
-  <a href="https://instagram.com/coach.ahmed.maher" target="_blank" rel="noopener">
-    <svg aria-hidden="true" viewBox="0 0 24 24"><defs><radialGradient id="igGrad" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FDF497"/><stop offset=".05" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#igGrad)"/><rect x="6" y="6" width="12" height="12" rx="3.6" fill="none" stroke="#FFFFFF" stroke-width="1.7"/><circle cx="12" cy="12" r="3" fill="none" stroke="#FFFFFF" stroke-width="1.7"/><circle cx="15.6" cy="8.4" r=".9" fill="#FFFFFF"/></svg>
-    <span dir="ltr">@coach.ahmed.maher</span>
-  </a>
-</footer>
-
+  <footer>
+    <a href="https://wa.me/971562723518" data-wa="ask"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#25D366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#FFFFFF" d="M9.2 7.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.3 3.6 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2z"/></svg><span dir="ltr">056 272 3518</span></a>
+    <a href="https://instagram.com/coach.ahmed.maher" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><defs><radialGradient id="ig" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#FDF497"/><stop offset=".05" stop-color="#FDF497"/><stop offset=".45" stop-color="#FD5949"/><stop offset=".6" stop-color="#D6249F"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" fill="url(#ig)"/><rect x="6" y="6" width="12" height="12" rx="3.6" fill="none" stroke="#FFFFFF" stroke-width="1.7"/><circle cx="12" cy="12" r="3" fill="none" stroke="#FFFFFF" stroke-width="1.7"/><circle cx="15.6" cy="8.4" r=".9" fill="#FFFFFF"/></svg><span dir="ltr">@coach.ahmed.maher</span></a>
+  </footer>
 </main>
 
-<a class="cta" href="https://wa.me/971562723518" data-wa="ask">
-  <svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#FFFFFF" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#25D366" d="M9.2 7.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.3 3.6 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2z"/></svg>
-  <span data-i="cta">احجز على الواتساب</span>
-</a>
+<a class="cta" href="https://wa.me/971562723518" data-wa="ask"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="#FFFFFF" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#25D366" d="M9.2 7.2c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.3 3.6 5.6 4.9 2.8 1.1 3.3.9 3.9.8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.1-.3-.2-.6-.4l-2-1c-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2z"/></svg><span data-i="cta">احجز على الواتساب</span></a>
 
 <script>
 (function(){
-var PHONE = '971562723518';
-var T = {
-ar:{dir:'rtl',doc:'كابتن أحمد ماهر | الاستشفاء الرياضي والحجامة',
-brand:'كابتن أحمد ماهر',pill:'جلسات منزلية برايفت',title:'الاستشفاء الرياضي',sub:'مساج رياضي وحجامة · خبرة منذ 2017',lic:'حاصل على ترخيص من الجهات المصرية',pkNote:'غير شاملة الحجامة الرطبة',
-sportsH:'الجلسات الرياضية',sportsLead:'كل جلسة شاملة جميع الأدوات:',
-tOil:'مساج بالزيوت',tIastm:'أدوات IASTM',tGun:'مسدسات المساج',tFire:'حجامة نارية',tSlide:'حجامة متزحلقة',tBreo:'جهاز الرقبة Breo',
-s1:'جلسة مركزة',s1d:'Upper Body أو Lower Body',s1m:'نصف الجسم كاملًا، وليست عضلة واحدة · لا تقل عن 60 دقيقة',
-s2:'جلسة كاملة',s2d:'الجسم كله',m90:'لا تقل عن 90 دقيقة',
-s3:'جلسة استشفاء عميق',s3d:'للرياضيين، وبعد البطولات والمجهود العالي',m120:'لا تقل عن 120 دقيقة',
-aed:'درهم',book:'احجز',
-more:'دليل الحجامة الكامل: الاستعداد والعناية بعد الجلسة',wetH:'الحجامة الرطبة',wetLead:'شاملة تدليك استرخائي وحجامة متزحلقة لمدة 20 دقيقة',tWet:'حجامة رطبة',tRelax:'تدليك استرخائي',
-w1:'أساسية · لحد 9 كاسات',m40:'لا تقل عن 40 دقيقة',w2:'شاملة · لحد 15 كاسة',m60:'لا تقل عن 60 دقيقة',
-alertT:'تنبيه',alert:'الأسعار غير شاملة مواصلات التنقل، وتختلف حسب المسافة.',
-packsH:'الباقات',packsLead:'جلسات كاملة بسعر أوفر',
-p1b:'وفّر 200 درهم',p1:'4 جلسات كاملة',p1v:'صلاحية 6 أسابيع من أول جلسة',
-p2b:'الأكثر توفيرًا · وفّر 300 درهم',p2:'8 جلسات كاملة',p2v:'صلاحية 12 أسبوعًا من أول جلسة',
-sub2:'اشترك في الباقة',cta:'احجز على الواتساب'},
-en:{dir:'ltr',doc:'Coach Ahmed Maher | Sports Recovery & Cupping',
-brand:'Coach Ahmed Maher',pill:'Private home sessions',title:'Sports Recovery',sub:'Sports massage & cupping · Experience since 2017',lic:'Holds a license from Egyptian authorities',pkNote:'Wet cupping not included',
-sportsH:'Sports Sessions',sportsLead:'Every session includes all tools:',
-tOil:'Oil massage',tIastm:'IASTM tools',tGun:'Massage guns',tFire:'Fire cupping',tSlide:'Sliding cupping',tBreo:'Breo neck massager',
-s1:'Focused Session',s1d:'Upper Body or Lower Body',s1m:'The whole half of the body, not a single muscle · At least 60 min',
-s2:'Full Body Session',s2d:'Whole body',m90:'At least 90 min',
-s3:'Deep Recovery Session',s3d:'For athletes, after competitions and intense training',m120:'At least 120 min',
-aed:'AED',book:'Book',
-more:'The complete hijama guide: preparation and aftercare',wetH:'Wet Cupping (Hijama)',wetLead:'Includes 20 min of relaxing massage and sliding cupping',tWet:'Wet cupping',tRelax:'Relaxing massage',
-w1:'Basic · Up to 9 cups',m40:'At least 40 min',w2:'Complete · Up to 15 cups',m60:'At least 60 min',
-alertT:'Please note',alert:'Prices do not include transportation, which varies by distance.',
-packsH:'Packages',packsLead:'Full sessions at a better price',
-p1b:'Save 200 AED',p1:'4 Full Sessions',p1v:'Valid for 6 weeks from the first session',
-p2b:'Best value · Save 300 AED',p2:'8 Full Sessions',p2v:'Valid for 12 weeks from the first session',
-sub2:'Get this package',cta:'Book on WhatsApp'},
-hi:{dir:'ltr',doc:'कोच अहमद माहेर | स्पोर्ट्स रिकवरी और कपिंग',
-brand:'कोच अहमद माहेर',pill:'प्राइवेट होम सेशन',title:'स्पोर्ट्स रिकवरी',sub:'स्पोर्ट्स मसाज और कपिंग (हिजामा) · 2017 से अनुभव',lic:'मिस्र के अधिकारियों से लाइसेंस प्राप्त',pkNote:'वेट कपिंग शामिल नहीं',
-sportsH:'स्पोर्ट्स सेशन',sportsLead:'हर सेशन में सभी टूल्स शामिल हैं:',
-tOil:'ऑयल मसाज',tIastm:'IASTM टूल्स',tGun:'मसाज गन',tFire:'फायर कपिंग',tSlide:'स्लाइडिंग कपिंग',tBreo:'Breo नेक मसाजर',
-s1:'फोकस्ड सेशन',s1d:'अपर बॉडी या लोअर बॉडी',s1m:'पूरा आधा शरीर, सिर्फ एक मांसपेशी नहीं · कम से कम 60 मिनट',
-s2:'फुल बॉडी सेशन',s2d:'पूरा शरीर',m90:'कम से कम 90 मिनट',
-s3:'डीप रिकवरी सेशन',s3d:'एथलीटों के लिए, प्रतियोगिता और भारी ट्रेनिंग के बाद',m120:'कम से कम 120 मिनट',
-aed:'दिरहम',book:'बुक करें',
-more:'हिजामा की पूरी गाइड: तैयारी और बाद की देखभाल',wetH:'वेट कपिंग (हिजामा)',wetLead:'20 मिनट की रिलैक्सिंग मसाज और स्लाइडिंग कपिंग शामिल',tWet:'वेट कपिंग',tRelax:'रिलैक्सिंग मसाज',
-w1:'बेसिक · 9 कप तक',m40:'कम से कम 40 मिनट',w2:'कम्प्लीट · 15 कप तक',m60:'कम से कम 60 मिनट',
-alertT:'ध्यान दें',alert:'कीमतों में आने-जाने का खर्च शामिल नहीं है, यह दूरी के अनुसार अलग होता है।',
-packsH:'पैकेज',packsLead:'बेहतर कीमत पर फुल सेशन',
-p1b:'200 दिरहम बचाएं',p1:'4 फुल सेशन',p1v:'पहले सेशन से 6 हफ्ते तक मान्य',
-p2b:'सबसे ज़्यादा बचत · 300 दिरहम बचाएं',p2:'8 फुल सेशन',p2v:'पहले सेशन से 12 हफ्ते तक मान्य',
-sub2:'पैकेज लें',cta:'WhatsApp पर बुक करें'},
-ur:{dir:'rtl',doc:'کوچ احمد ماہر | اسپورٹس ریکوری اور حجامہ',
-brand:'کوچ احمد ماہر',pill:'پرائیویٹ ہوم سیشن',title:'اسپورٹس ریکوری',sub:'اسپورٹس مساج اور حجامہ · 2017 سے تجربہ',lic:'مصری حکام سے لائسنس یافتہ',pkNote:'ویٹ کپنگ شامل نہیں',
-sportsH:'اسپورٹس سیشن',sportsLead:'ہر سیشن میں تمام ٹولز شامل ہیں:',
-tOil:'آئل مساج',tIastm:'IASTM ٹولز',tGun:'مساج گن',tFire:'فائر کپنگ',tSlide:'سلائیڈنگ کپنگ',tBreo:'Breo نیک مساجر',
-s1:'فوکسڈ سیشن',s1d:'اپر باڈی یا لوئر باڈی',s1m:'پورا آدھا جسم، صرف ایک پٹھا نہیں · کم از کم 60 منٹ',
-s2:'فل باڈی سیشن',s2d:'پورا جسم',m90:'کم از کم 90 منٹ',
-s3:'ڈیپ ریکوری سیشن',s3d:'کھلاڑیوں کے لیے، مقابلوں اور سخت ٹریننگ کے بعد',m120:'کم از کم 120 منٹ',
-aed:'درہم',book:'بک کریں',
-more:'حجامہ کی مکمل گائیڈ: تیاری اور بعد کی دیکھ بھال',wetH:'ویٹ کپنگ (حجامہ)',wetLead:'20 منٹ کا ریلیکسنگ مساج اور سلائیڈنگ کپنگ شامل',tWet:'ویٹ کپنگ',tRelax:'ریلیکسنگ مساج',
-w1:'بیسک · 9 کپ تک',m40:'کم از کم 40 منٹ',w2:'مکمل · 15 کپ تک',m60:'کم از کم 60 منٹ',
-alertT:'نوٹ',alert:'قیمتوں میں آنے جانے کا خرچ شامل نہیں، یہ فاصلے کے مطابق مختلف ہوتا ہے۔',
-packsH:'پیکجز',packsLead:'بہتر قیمت پر فل سیشن',
-p1b:'200 درہم بچائیں',p1:'4 فل سیشن',p1v:'پہلے سیشن سے 6 ہفتے تک قابلِ استعمال',
-p2b:'سب سے زیادہ بچت · 300 درہم بچائیں',p2:'8 فل سیشن',p2v:'پہلے سیشن سے 12 ہفتے تک قابلِ استعمال',
-sub2:'پیکج لیں',cta:'واٹس ایپ پر بک کریں'}
+'use strict';
+var PHONE='971562723518';
+var T={
+ar:{dir:'rtl',doc:'كابتن أحمد ماهر | فين الوجع؟',
+ brand:'كابتن أحمد ماهر',pill:'جلسات منزلية برايفت',lic:'حاصل على ترخيص من الجهات المصرية',
+ h1a:'فين',h1b:'الوجع؟',tag:'واحنا نشحن جسمك من جديد',sub:'مساج رياضي وحجامة · خبرة منذ 2017',
+ mapT:'اختار المنطقة',mapHint:'اضغط على اختيار تحت',batL:'شحن جسمك بعد الجلسة',
+ zUpper:'الجزء العلوي',zLower:'الجزء السفلي',zFull:'الجسم كله',zDeep:'استشفاء عميق',aed:'درهم',
+ tOil:'مساج بالزيوت',tIastm:'أدوات IASTM',tGun:'مسدسات المساج',tFire:'حجامة نارية',tSlide:'حجامة متزحلقة',tBreo:'جهاز الرقبة Breo',
+ bookThis:'احجز الجلسة دي',allT:'كل الجلسات الرياضية',allNote:'شاملة كل الأدوات',
+ r1:'جلسة مركزة · علوي أو سفلي',r2:'جلسة كاملة · الجسم كله',r3:'استشفاء عميق · للرياضيين',
+ m60:'60+ دقيقة',m90:'90+ دقيقة',m120:'120+ دقيقة',charge:'شحن',
+ wetT:'الحجامة الرطبة',wetLead:'شاملة تدليك استرخائي وحجامة متزحلقة لمدة 20 دقيقة',w1:'أساسية',w2:'شاملة',w1m:'لحد 9 كاسات · 40+ دقيقة',w2m:'لحد 15 كاسة · 60+ دقيقة',book:'احجز',
+ guide:'دليل الحجامة الكامل والاستبيان قبل الحجز',noticeB:'تنبيه:',notice:'الأسعار غير شاملة مواصلات التنقل، وتختلف حسب المسافة.',
+ pkT:'باور بانك',pkNote:'الباقات · غير شاملة الحجامة الرطبة',
+ k1:'باقة · 4 جلسات كاملة',k1n:'شحن كل أسبوع',k1m1:'الجلسة بـ',k1m2:'بدل 300 · صلاحية 6 أسابيع',buy:'اشترك في الباقة',save:'وفّر',
+ best:'الأكثر توفيرًا',k2:'باقة · 8 جلسات كاملة',k2n:'شحن كامل',k2m1:'الجلسة الثامنة مجانًا + خصم 200 درهم',k2m2:'صلاحية 12 أسبوعًا',cta:'احجز على الواتساب',
+ Z:{upper:['جلسة مركزة · علوي','Upper Body: الضهر والرقبة والكتف والدراعين، نصف الجسم كاملًا وليست عضلة واحدة · لا تقل عن 60 دقيقة'],
+    lower:['جلسة مركزة · سفلي','Lower Body: أسفل الضهر والحوض والرجلين، نصف الجسم كاملًا وليست عضلة واحدة · لا تقل عن 60 دقيقة'],
+    full:['جلسة كاملة','الجسم كله · لا تقل عن 90 دقيقة'],
+    deep:['جلسة استشفاء عميق','للرياضيين، وبعد البطولات والمجهود العالي · الجسم كله · لا تقل عن 120 دقيقة']}},
+en:{dir:'ltr',doc:'Coach Ahmed Maher | Where does it hurt?',
+ brand:'Coach Ahmed Maher',pill:'Private home sessions',lic:'Holds a license from Egyptian authorities',
+ h1a:'Where does it',h1b:'hurt?',tag:"We'll recharge your body",sub:'Sports massage & cupping · Experience since 2017',
+ mapT:'Choose the area',mapHint:'Tap an option below',batL:'Your body charge after the session',
+ zUpper:'Upper body',zLower:'Lower body',zFull:'Full body',zDeep:'Deep recovery',aed:'AED',
+ tOil:'Oil massage',tIastm:'IASTM tools',tGun:'Massage guns',tFire:'Fire cupping',tSlide:'Sliding cupping',tBreo:'Breo neck massager',
+ bookThis:'Book this session',allT:'All sports sessions',allNote:'All tools included',
+ r1:'Focused session · upper or lower',r2:'Full session · whole body',r3:'Deep recovery · for athletes',
+ m60:'60+ min',m90:'90+ min',m120:'120+ min',charge:'Charge',
+ wetT:'Wet Cupping (Hijama)',wetLead:'Includes 20 min of relaxing massage and sliding cupping',w1:'Basic',w2:'Complete',w1m:'Up to 9 cups · 40+ min',w2m:'Up to 15 cups · 60+ min',book:'Book',
+ guide:'Full hijama guide & pre-booking questionnaire',noticeB:'Please note:',notice:'Prices do not include transportation, which varies by distance.',
+ pkT:'Power banks',pkNote:'Packages · wet cupping not included',
+ k1:'Package · 4 full sessions',k1n:'A charge every week',k1m1:'Each session',k1m2:'instead of 300 · valid 6 weeks',buy:'Get this package',save:'Save',
+ best:'Best value',k2:'Package · 8 full sessions',k2n:'Full charge',k2m1:'8th session free + 200 AED off',k2m2:'valid 12 weeks',cta:'Book on WhatsApp',
+ Z:{upper:['Focused session · upper','Upper body: back, neck, shoulders and arms. The whole half of the body, not a single muscle · at least 60 min'],
+    lower:['Focused session · lower','Lower body: lower back, hips and legs. The whole half of the body, not a single muscle · at least 60 min'],
+    full:['Full session','Whole body · at least 90 min'],
+    deep:['Deep recovery session','For athletes, after competitions and intense training · whole body · at least 120 min']}},
+hi:{dir:'ltr',doc:'कोच अहमद माहेर | दर्द कहाँ है?',
+ brand:'कोच अहमद माहेर',pill:'प्राइवेट होम सेशन',lic:'मिस्र के अधिकारियों से लाइसेंस प्राप्त',
+ h1a:'दर्द',h1b:'कहाँ है?',tag:'हम आपके शरीर को फिर से चार्ज करेंगे',sub:'स्पोर्ट्स मसाज और कपिंग (हिजामा) · 2017 से अनुभव',
+ mapT:'जगह चुनें',mapHint:'नीचे किसी विकल्प पर टैप करें',batL:'सेशन के बाद आपके शरीर का चार्ज',
+ zUpper:'ऊपरी शरीर',zLower:'निचला शरीर',zFull:'पूरा शरीर',zDeep:'डीप रिकवरी',aed:'दिरहम',
+ tOil:'ऑयल मसाज',tIastm:'IASTM टूल्स',tGun:'मसाज गन',tFire:'फायर कपिंग',tSlide:'स्लाइडिंग कपिंग',tBreo:'Breo नेक मसाजर',
+ bookThis:'यह सेशन बुक करें',allT:'सभी स्पोर्ट्स सेशन',allNote:'सभी टूल्स शामिल',
+ r1:'फोकस्ड सेशन · ऊपरी या निचला',r2:'फुल सेशन · पूरा शरीर',r3:'डीप रिकवरी · एथलीटों के लिए',
+ m60:'60+ मिनट',m90:'90+ मिनट',m120:'120+ मिनट',charge:'चार्ज',
+ wetT:'वेट कपिंग (हिजामा)',wetLead:'20 मिनट की रिलैक्सिंग मसाज और स्लाइडिंग कपिंग शामिल',w1:'बेसिक',w2:'कम्प्लीट',w1m:'9 कप तक · 40+ मिनट',w2m:'15 कप तक · 60+ मिनट',book:'बुक करें',
+ guide:'हिजामा की पूरी गाइड और बुकिंग से पहले की प्रश्नावली',noticeB:'ध्यान दें:',notice:'कीमतों में आने-जाने का खर्च शामिल नहीं है, यह दूरी के अनुसार अलग होता है।',
+ pkT:'पावर बैंक',pkNote:'पैकेज · वेट कपिंग शामिल नहीं',
+ k1:'पैकेज · 4 फुल सेशन',k1n:'हर हफ्ते चार्ज',k1m1:'हर सेशन',k1m2:'300 की जगह · 6 हफ्ते तक मान्य',buy:'पैकेज लें',save:'बचत',
+ best:'सबसे ज़्यादा बचत',k2:'पैकेज · 8 फुल सेशन',k2n:'फुल चार्ज',k2m1:'8वां सेशन मुफ्त + 200 दिरहम की छूट',k2m2:'12 हफ्ते तक मान्य',cta:'WhatsApp पर बुक करें',
+ Z:{upper:['फोकस्ड सेशन · ऊपरी','ऊपरी शरीर: पीठ, गर्दन, कंधे और बाजू। पूरा आधा शरीर, सिर्फ एक मांसपेशी नहीं · कम से कम 60 मिनट'],
+    lower:['फोकस्ड सेशन · निचला','निचला शरीर: कमर का निचला हिस्सा, कूल्हे और पैर। पूरा आधा शरीर, सिर्फ एक मांसपेशी नहीं · कम से कम 60 मिनट'],
+    full:['फुल सेशन','पूरा शरीर · कम से कम 90 मिनट'],
+    deep:['डीप रिकवरी सेशन','एथलीटों के लिए, प्रतियोगिता और भारी ट्रेनिंग के बाद · पूरा शरीर · कम से कम 120 मिनट']}},
+ur:{dir:'rtl',doc:'کوچ احمد ماہر | درد کہاں ہے؟',
+ brand:'کوچ احمد ماہر',pill:'پرائیویٹ ہوم سیشن',lic:'مصری حکام سے لائسنس یافتہ',
+ h1a:'درد',h1b:'کہاں ہے؟',tag:'ہم آپ کے جسم کو دوبارہ چارج کریں گے',sub:'اسپورٹس مساج اور حجامہ · 2017 سے تجربہ',
+ mapT:'جگہ منتخب کریں',mapHint:'نیچے کسی آپشن پر ٹیپ کریں',batL:'سیشن کے بعد آپ کے جسم کا چارج',
+ zUpper:'اوپری جسم',zLower:'نچلا جسم',zFull:'پورا جسم',zDeep:'ڈیپ ریکوری',aed:'درہم',
+ tOil:'آئل مساج',tIastm:'IASTM ٹولز',tGun:'مساج گن',tFire:'فائر کپنگ',tSlide:'سلائیڈنگ کپنگ',tBreo:'Breo نیک مساجر',
+ bookThis:'یہ سیشن بک کریں',allT:'تمام اسپورٹس سیشن',allNote:'تمام ٹولز شامل',
+ r1:'فوکسڈ سیشن · اوپری یا نچلا',r2:'فل سیشن · پورا جسم',r3:'ڈیپ ریکوری · کھلاڑیوں کے لیے',
+ m60:'60+ منٹ',m90:'90+ منٹ',m120:'120+ منٹ',charge:'چارج',
+ wetT:'ویٹ کپنگ (حجامہ)',wetLead:'20 منٹ کا ریلیکسنگ مساج اور سلائیڈنگ کپنگ شامل',w1:'بیسک',w2:'مکمل',w1m:'9 کپ تک · 40+ منٹ',w2m:'15 کپ تک · 60+ منٹ',book:'بک کریں',
+ guide:'حجامہ کی مکمل گائیڈ اور بکنگ سے پہلے سوالنامہ',noticeB:'نوٹ:',notice:'قیمتوں میں آنے جانے کا خرچ شامل نہیں، یہ فاصلے کے مطابق مختلف ہوتا ہے۔',
+ pkT:'پاور بینک',pkNote:'پیکجز · ویٹ کپنگ شامل نہیں',
+ k1:'پیکج · 4 فل سیشن',k1n:'ہر ہفتے چارج',k1m1:'ہر سیشن',k1m2:'300 کے بجائے · 6 ہفتے تک قابلِ استعمال',buy:'پیکج لیں',save:'بچت',
+ best:'سب سے زیادہ بچت',k2:'پیکج · 8 فل سیشن',k2n:'فل چارج',k2m1:'آٹھواں سیشن مفت + 200 درہم کی چھوٹ',k2m2:'12 ہفتے تک قابلِ استعمال',cta:'واٹس ایپ پر بک کریں',
+ Z:{upper:['فوکسڈ سیشن · اوپری','اوپری جسم: کمر، گردن، کندھے اور بازو۔ پورا آدھا جسم، صرف ایک پٹھا نہیں · کم از کم 60 منٹ'],
+    lower:['فوکسڈ سیشن · نچلا','نچلا جسم: کمر کا نچلا حصہ، کولہے اور ٹانگیں۔ پورا آدھا جسم، صرف ایک پٹھا نہیں · کم از کم 60 منٹ'],
+    full:['فل سیشن','پورا جسم · کم از کم 90 منٹ'],
+    deep:['ڈیپ ریکوری سیشن','کھلاڑیوں کے لیے، مقابلوں اور سخت ٹریننگ کے بعد · پورا جسم · کم از کم 120 منٹ']}}
 };
-/* WhatsApp messages: Arabic for Arabic visitors, English for everyone else so the coach can read them */
-var MSG = {
+/* WhatsApp messages: Arabic visitors write in Arabic, everyone else in English so the coach can read them */
+var MSG={
 ar:{hi:'أهلًا كابتن أحمد، عايز أحجز: ',ask:'أهلًا كابتن أحمد، عايز أستفسر عن الجلسات',cur:'درهم',
-s1:'جلسة مركزة',s2:'جلسة كاملة',s3:'جلسة استشفاء عميق',w1:'حجامة رطبة أساسية',w2:'حجامة رطبة شاملة',p1:'باقة 4 جلسات كاملة',p2:'باقة 8 جلسات كاملة'},
+  upper:'جلسة مركزة (الجزء العلوي)',lower:'جلسة مركزة (الجزء السفلي)',full:'جلسة كاملة',deep:'جلسة استشفاء عميق',
+  w1:'حجامة رطبة أساسية',w2:'حجامة رطبة شاملة',p1:'باقة 4 جلسات كاملة',p2:'باقة 8 جلسات كاملة'},
 en:{hi:'Hi Coach Ahmed, I would like to book: ',ask:'Hi Coach Ahmed, I would like to ask about the sessions',cur:'AED',
-s1:'Focused Session',s2:'Full Body Session',s3:'Deep Recovery Session',w1:'Wet Cupping - Basic',w2:'Wet Cupping - Complete',p1:'4 Full Sessions package',p2:'8 Full Sessions package'}
+  upper:'Focused session (upper body)',lower:'Focused session (lower body)',full:'Full body session',deep:'Deep recovery session',
+  w1:'Wet cupping - basic',w2:'Wet cupping - complete',p1:'4 full sessions package',p2:'8 full sessions package'}
 };
-function apply(lang){
-  if(!T[lang]) lang='ar';
-  var t=T[lang];
+var PRICE={upper:200,lower:200,full:300,deep:400}, CHARGE={upper:50,lower:50,full:80,deep:100};
+var lang='ar', zone='upper';
+
+function waURL(text){ return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(text); }
+function msgs(){ return MSG[lang==='ar'?'ar':'en']; }
+
+function setZone(z){
+  zone=z; var map=document.getElementById('map'), t=T[lang], m=msgs();
+  map.setAttribute('data-z',z);
+  document.getElementById('fill').style.height=CHARGE[z]+'%';
+  document.getElementById('pct').textContent=CHARGE[z]+'%';
+  document.getElementById('pName').textContent=t.Z[z][0];
+  document.getElementById('pPrice').textContent=PRICE[z];
+  document.getElementById('pInfo').textContent=t.Z[z][1];
+  var bk=document.getElementById('pBook');
+  bk.href=waURL(m.hi+m[z]+' ('+PRICE[z]+' '+m.cur+')'); bk.target='_blank'; bk.rel='noopener';
+  map.querySelectorAll('.zones button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-z')===z?'true':'false'); });
+}
+
+function apply(l){
+  lang = T[l] ? l : 'ar';
+  var t=T[lang], m=msgs();
   document.documentElement.lang=lang;
   document.documentElement.dir=t.dir;
   document.title=t.doc;
-  document.querySelectorAll('[data-i]').forEach(function(el){
-    var k=el.getAttribute('data-i'); if(t[k]!=null) el.textContent=t[k];
-  });
-  var m=MSG[lang==='ar'?'ar':'en'];
+  document.querySelectorAll('[data-i]').forEach(function(el){ var k=el.getAttribute('data-i'); if(typeof t[k]==='string') el.textContent=t[k]; });
   document.querySelectorAll('[data-wa]').forEach(function(a){
     var k=a.getAttribute('data-wa'), p=a.getAttribute('data-price');
-    var text = k==='ask' ? m.ask : m.hi + m[k] + ' (' + p + ' ' + m.cur + ')';
-    a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(text);
-    a.target='_blank'; a.rel='noopener';
+    a.href=waURL(k==='ask' ? m.ask : m.hi+m[k]+' ('+p+' '+m.cur+')'); a.target='_blank'; a.rel='noopener';
   });
-  document.querySelectorAll('.langs button').forEach(function(b){
-    b.setAttribute('aria-pressed', b.getAttribute('data-set')===lang ? 'true':'false');
-  });
+  document.querySelectorAll('.langs button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-set')===lang?'true':'false'); });
+  setZone(zone);
   try{ localStorage.setItem('lang',lang); }catch(e){}
 }
-var btn=document.querySelector('.lang-btn'), menu=document.getElementById('langMenu');
-function openMenu(o){ menu.hidden=!o; btn.setAttribute('aria-expanded', o?'true':'false'); }
-btn.addEventListener('click',function(e){ e.stopPropagation(); openMenu(menu.hidden); });
-document.addEventListener('click',function(e){ if(!menu.hidden && !menu.contains(e.target)) openMenu(false); });
-document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !menu.hidden){ openMenu(false); btn.focus(); } });
-document.querySelectorAll('.langs button').forEach(function(b){
-  b.addEventListener('click',function(){ apply(b.getAttribute('data-set')); openMenu(false); });
-});
+
+document.querySelectorAll('.zones button').forEach(function(b){ b.addEventListener('click',function(){ setZone(b.getAttribute('data-z')); }); });
+
+var lb=document.querySelector('.lang-btn'), lm=document.getElementById('langMenu');
+function openMenu(o){ lm.hidden=!o; lb.setAttribute('aria-expanded',o?'true':'false'); }
+lb.addEventListener('click',function(e){ e.stopPropagation(); openMenu(lm.hidden); });
+document.addEventListener('click',function(e){ if(!lm.hidden && !lm.contains(e.target)) openMenu(false); });
+document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !lm.hidden){ openMenu(false); lb.focus(); } });
+document.querySelectorAll('.langs button').forEach(function(b){ b.addEventListener('click',function(){ apply(b.getAttribute('data-set')); openMenu(false); }); });
+
 var start='ar';
-try{
-  var q=new URLSearchParams(location.search).get('lang');
-  start = q || localStorage.getItem('lang') || 'ar';
-}catch(e){}
+try{ start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('lang')||'ar'; }catch(e){}
 apply(start);
 })();
 </script>
