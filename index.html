@@ -114,32 +114,6 @@ html[dir="rtl"] .hero .tag{background-image:linear-gradient(270deg,var(--coral),
 .book{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:900;font-size:16px;text-decoration:none}
 .book:hover{background:#FFFFFF}
 
-.tools-l{margin:0;font-size:12px;font-weight:700;color:var(--muted)}
-/* massage types */
-.types{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.ty{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:6px}
-.ty .ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(255,107,79,.14);color:var(--coral)}
-.ty:nth-child(2) .ic{background:rgba(255,179,74,.14);color:var(--amber)}
-.ty .ic svg{width:24px;height:24px}
-.ty h3{margin:4px 0 0;font-size:17px;font-weight:900;line-height:1.35}
-.ty .en{font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--muted);font-family:'Cairo',sans-serif;text-transform:uppercase}
-.ty p{margin:0;font-size:13px;color:var(--muted);line-height:1.6}
-.ty-sm{grid-column:1 / -1;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;border:1px dashed var(--line);background:transparent}
-.ty-sm .ic{width:36px;height:36px;flex-shrink:0;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(70,217,168,.12);color:var(--mint)}
-.ty-sm .ic svg{width:20px;height:20px}
-.ty-sm b{font-size:14px;font-weight:900}
-.ty-sm span{display:block;font-size:12.5px;color:var(--muted);line-height:1.55}
-@media (max-width:360px){.types{grid-template-columns:1fr}}
-/* session steps: a charge line from coral to mint */
-.steps{position:relative;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
-.steps::before{content:"";position:absolute;top:18px;bottom:18px;inset-inline-start:17px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--coral),var(--amber) 55%,var(--mint))}
-.steps li{position:relative;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}
-.steps .n{position:relative;z-index:1;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--bg);border:3px solid var(--amber);font-weight:900;font-size:15px;font-family:'Cairo',sans-serif}
-.steps li:first-child .n{border-color:var(--coral)}
-.steps li:last-child .n{border-color:var(--mint)}
-.steps .c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
-.steps h3{margin:0;font-size:16px;font-weight:900}
-.steps p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
 /* sections */
 .sec{display:flex;flex-direction:column;gap:12px}
 .sec-h{display:flex;align-items:center;justify-content:space-between;gap:8px 10px;flex-wrap:wrap}
@@ -249,7 +223,7 @@ footer svg{width:28px;height:28px;flex-shrink:0}
     <span class="lic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg><span data-i="lic">حاصل على ترخيص من الجهات المصرية</span></span>
     <h1 class="disp"><span data-i="h1a">فين</span> <em data-i="h1b">الوجع؟</em></h1>
     <p class="tag disp" data-i="tag">واحنا نشحن جسمك من جديد</p>
-    <p class="sub" data-i="sub">مساج وحجامة · خبرة منذ 2017</p>
+    <p class="sub" data-i="sub">مساج رياضي وحجامة · خبرة منذ 2017</p>
   </header>
 
   <!-- interactive body map + battery -->
@@ -293,7 +267,6 @@ footer svg{width:28px;height:28px;flex-shrink:0}
     <div class="pick" aria-live="polite">
       <div class="pick-row"><h3 id="pName">جلسة مركزة · علوي</h3><span class="pr"><span id="pPrice">200</span> <small data-i="aed">درهم</small></span></div>
       <p id="pInfo"></p>
-      <p class="tools-l" data-i="toolsL">أدوات بنستخدمها حسب احتياجك</p>
       <ul class="tools" aria-label="tools">
         <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/></svg><span data-i="tOil">مساج بالزيوت</span></li>
         <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13c4-5 10-8 17-8.5l1 2.5c-6 1.5-11 4.5-15 8.5z"/><path d="M4 19.5h3.5"/><path d="M10 19.5h3.5"/><path d="M16 19.5h3.5"/></svg><span data-i="tIastm">أدوات IASTM</span></li>
@@ -306,47 +279,14 @@ footer svg{width:28px;height:28px;flex-shrink:0}
     </div>
   </section>
 
-  <!-- massage types -->
-  <section class="sec" aria-labelledby="typT">
-    <div class="sec-h"><h2 class="disp" id="typT" data-i="typT">اختار نوع المساج</h2><span class="note-pill" data-i="typNote">انت اللي بتختار</span></div>
-    <div class="types">
-      <article class="ty">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6"/><path d="M8 7l4 4 4-4"/><path d="M4 15c2.5-1.6 5.5-1.6 8 0s5.5 1.6 8 0"/><path d="M4 19c2.5-1.6 5.5-1.6 8 0s5.5 1.6 8 0"/></svg></span>
-        <h3 data-i="ty1">مساج عميق</h3><span class="en">Deep tissue</span>
-        <p data-i="ty1p">ضغط يدوي قوي ومدروس على طبقات العضلة العميقة، لفك الشد والعُقد المزمنة.</p>
-      </article>
-      <article class="ty">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><path d="M5 12c2-2.5 4.5-3.5 7-3.5s5 1 7 3.5"/><path d="M12 8.5V20"/><path d="M9 13.5h6"/></svg></span>
-        <h3 data-i="ty2">ضهر ورقبة وكتف</h3><span class="en">Back · neck · shoulders</span>
-        <p data-i="ty2p">لشد المكتب والموبايل والسواقة الطويلة. تركيز كامل على الجزء العلوي.</p>
-      </article>
-      <div class="ty-sm">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3c2.5 3 2.5 15 0 18M3.5 9h17M3.5 15h17"/></svg></span>
-        <div><b data-i="ty3">وكمان: مساج رياضي</b><span data-i="ty3p">للرياضيين وقبل أو بعد البطولات، مع أدوات IASTM والمسدسات والكاسات لو محتاجها.</span></div>
-      </div>
-    </div>
-  </section>
-
   <!-- all sessions -->
   <section class="sec" aria-labelledby="allT">
-    <div class="sec-h"><h2 class="disp" id="allT" data-i="allT">كل الجلسات</h2><span class="note-pill" data-i="allNote">السعر حسب المنطقة والمدة</span></div>
+    <div class="sec-h"><h2 class="disp" id="allT" data-i="allT">كل الجلسات الرياضية</h2><span class="note-pill" data-i="allNote">شاملة كل الأدوات</span></div>
     <div class="rows">
       <div class="row"><h3 data-i="r1">جلسة مركزة · علوي أو سفلي</h3><span class="pr"><span class="ltr">200</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m60">60+ دقيقة</span><i style="--w:.5"><b style="width:50%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">50%</span></span></div></div>
       <div class="row"><h3 data-i="r2">جلسة كاملة · الجسم كله</h3><span class="pr"><span class="ltr">300</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m90">90+ دقيقة</span><i style="--w:.8"><b style="width:80%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">80%</span></span></div></div>
-      <div class="row"><h3 data-i="r3">استشفاء عميق · بعد المجهود العالي</h3><span class="pr"><span class="ltr">400</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m120">120+ دقيقة</span><i style="--w:1"><b style="width:100%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">100%</span></span></div></div>
+      <div class="row"><h3 data-i="r3">استشفاء عميق · للرياضيين</h3><span class="pr"><span class="ltr">400</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m120">120+ دقيقة</span><i style="--w:1"><b style="width:100%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">100%</span></span></div></div>
     </div>
-  </section>
-
-  <!-- what happens in the session -->
-  <section class="sec" aria-labelledby="stT">
-    <div class="sec-h"><h2 class="disp" id="stT" data-i="stT">إيه اللي بيحصل في الجلسة؟</h2></div>
-    <ol class="steps">
-      <li><span class="n" aria-hidden="true">1</span><div class="c"><h3 data-i="st1">نتكلم الأول</h3><p data-i="st1p">فين الوجع، وتاريخك الصحي، ونوع الضغط اللي يريحك. انت اللي بتحدد.</p></div></li>
-      <li><span class="n" aria-hidden="true">2</span><div class="c"><h3 data-i="st2">بنجهّز المكان</h3><p data-i="st2p">بجيبلك سرير مساج احترافي وزيوت نضيفة لحد بيتك.</p></div></li>
-      <li><span class="n" aria-hidden="true">3</span><div class="c"><h3 data-i="st3">الشغل الأساسي</h3><p data-i="st3p">مساج يدوي على المنطقة اللي اخترتها. ولو محتاج، بنضيف أدوات زي IASTM أو المسدس أو الكاسات، بعد موافقتك.</p></div></li>
-      <li><span class="n" aria-hidden="true">4</span><div class="c"><h3 data-i="st4">لمسة الراحة</h3><p data-i="st4p">جهاز Breo للرقبة وإطالات خفيفة في الآخر.</p></div></li>
-      <li><span class="n" aria-hidden="true">5</span><div class="c"><h3 data-i="st5">بعد الجلسة</h3><p data-i="st5p">نصايح بسيطة: مية، وحركة، وإزاي تحافظ على النتيجة.</p></div></li>
-    </ol>
   </section>
 
   <!-- wet hijama -->
@@ -404,14 +344,13 @@ footer svg{width:28px;height:28px;flex-shrink:0}
 var PHONE='971562723518';
 var T={
 ar:{dir:'rtl',doc:'كابتن أحمد ماهر | فين الوجع؟',
- toolsL:'أدوات بنستخدمها حسب احتياجك',typT:'اختار نوع المساج',typNote:'انت اللي بتختار',ty1:'مساج عميق',ty1p:'ضغط يدوي قوي ومدروس على طبقات العضلة العميقة، لفك الشد والعُقد المزمنة.',ty2:'ضهر ورقبة وكتف',ty2p:'لشد المكتب والموبايل والسواقة الطويلة. تركيز كامل على الجزء العلوي.',ty3:'وكمان: مساج رياضي',ty3p:'للرياضيين وقبل أو بعد البطولات، مع أدوات IASTM والمسدسات والكاسات لو محتاجها.',stT:'إيه اللي بيحصل في الجلسة؟',st1:'نتكلم الأول',st1p:'فين الوجع، وتاريخك الصحي، ونوع الضغط اللي يريحك. انت اللي بتحدد.',st2:'بنجهّز المكان',st2p:'بجيبلك سرير مساج احترافي وزيوت نضيفة لحد بيتك.',st3:'الشغل الأساسي',st3p:'مساج يدوي على المنطقة اللي اخترتها. ولو محتاج، بنضيف أدوات زي IASTM أو المسدس أو الكاسات، بعد موافقتك.',st4:'لمسة الراحة',st4p:'جهاز Breo للرقبة وإطالات خفيفة في الآخر.',st5:'بعد الجلسة',st5p:'نصايح بسيطة: مية، وحركة، وإزاي تحافظ على النتيجة.',
  brand:'كابتن أحمد ماهر',pill:'جلسات منزلية برايفت',lic:'حاصل على ترخيص من الجهات المصرية',
- h1a:'فين',h1b:'الوجع؟',tag:'واحنا نشحن جسمك من جديد',sub:'مساج وحجامة · خبرة منذ 2017',
+ h1a:'فين',h1b:'الوجع؟',tag:'واحنا نشحن جسمك من جديد',sub:'مساج رياضي وحجامة · خبرة منذ 2017',
  mapT:'اختار المنطقة',mapHint:'اضغط على اختيار تحت',batL:'شحن جسمك بعد الجلسة',
  zUpper:'الجزء العلوي',zLower:'الجزء السفلي',zFull:'الجسم كله',zDeep:'استشفاء عميق',aed:'درهم',
  tOil:'مساج بالزيوت',tIastm:'أدوات IASTM',tGun:'مسدسات المساج',tFire:'حجامة نارية',tSlide:'حجامة متزحلقة',tBreo:'جهاز الرقبة Breo',
- bookThis:'احجز الجلسة دي',allT:'كل الجلسات',allNote:'السعر حسب المنطقة والمدة',
- r1:'جلسة مركزة · علوي أو سفلي',r2:'جلسة كاملة · الجسم كله',r3:'استشفاء عميق · بعد المجهود العالي',
+ bookThis:'احجز الجلسة دي',allT:'كل الجلسات الرياضية',allNote:'شاملة كل الأدوات',
+ r1:'جلسة مركزة · علوي أو سفلي',r2:'جلسة كاملة · الجسم كله',r3:'استشفاء عميق · للرياضيين',
  m60:'60+ دقيقة',m90:'90+ دقيقة',m120:'120+ دقيقة',charge:'شحن',
  wetT:'الحجامة الرطبة',wetLead:'شاملة تدليك استرخائي وحجامة متزحلقة لمدة 20 دقيقة',w1:'أساسية',w2:'شاملة',w1m:'لحد 9 كاسات · 40+ دقيقة',w2m:'لحد 15 كاسة · 60+ دقيقة',book:'احجز',
  guide:'دليل الحجامة الكامل والاستبيان قبل الحجز',noticeB:'تنبيه:',notice:'الأسعار غير شاملة مواصلات التنقل، وتختلف حسب المسافة.',
@@ -423,14 +362,13 @@ ar:{dir:'rtl',doc:'كابتن أحمد ماهر | فين الوجع؟',
     full:['جلسة كاملة','الجسم كله · لا تقل عن 90 دقيقة'],
     deep:['جلسة استشفاء عميق','للرياضيين، وبعد البطولات والمجهود العالي · الجسم كله · لا تقل عن 120 دقيقة']}},
 en:{dir:'ltr',doc:'Coach Ahmed Maher | Where does it hurt?',
- toolsL:'Tools we use when you need them',typT:'Choose your massage',typNote:'You choose',ty1:'Deep tissue massage',ty1p:'Firm, controlled hands-on pressure into the deeper muscle layers to release tension and long-standing knots.',ty2:'Back, neck & shoulders',ty2p:'For desk, phone and long-drive tightness. Full focus on the upper body.',ty3:'Also: sports massage',ty3p:'For athletes, before or after competitions, with IASTM tools, massage guns and cups when needed.',stT:'What happens in the session?',st1:'We talk first',st1p:'Where it hurts, your health history and the pressure you like. You decide.',st2:'We set up',st2p:'I bring a professional massage table and clean oils to your home.',st3:'The main work',st3p:'Hands-on massage on the area you chose. If needed, we add tools like IASTM, the massage gun or cups, with your consent.',st4:'The finishing touch',st4p:'The Breo neck massager and light stretching at the end.',st5:'After the session',st5p:'Simple advice: water, movement and how to keep the result.',
  brand:'Coach Ahmed Maher',pill:'Private home sessions',lic:'Holds a license from Egyptian authorities',
- h1a:'Where does it',h1b:'hurt?',tag:"We'll recharge your body",sub:'Massage & cupping · Experience since 2017',
+ h1a:'Where does it',h1b:'hurt?',tag:"We'll recharge your body",sub:'Sports massage & cupping · Experience since 2017',
  mapT:'Choose the area',mapHint:'Tap an option below',batL:'Your body charge after the session',
  zUpper:'Upper body',zLower:'Lower body',zFull:'Full body',zDeep:'Deep recovery',aed:'AED',
  tOil:'Oil massage',tIastm:'IASTM tools',tGun:'Massage guns',tFire:'Fire cupping',tSlide:'Sliding cupping',tBreo:'Breo neck massager',
- bookThis:'Book this session',allT:'All sessions',allNote:'Price by area and duration',
- r1:'Focused session · upper or lower',r2:'Full session · whole body',r3:'Deep recovery · after hard effort',
+ bookThis:'Book this session',allT:'All sports sessions',allNote:'All tools included',
+ r1:'Focused session · upper or lower',r2:'Full session · whole body',r3:'Deep recovery · for athletes',
  m60:'60+ min',m90:'90+ min',m120:'120+ min',charge:'Charge',
  wetT:'Wet Cupping (Hijama)',wetLead:'Includes 20 min of relaxing massage and sliding cupping',w1:'Basic',w2:'Complete',w1m:'Up to 9 cups · 40+ min',w2m:'Up to 15 cups · 60+ min',book:'Book',
  guide:'Full hijama guide & pre-booking questionnaire',noticeB:'Please note:',notice:'Prices do not include transportation, which varies by distance.',
@@ -442,14 +380,13 @@ en:{dir:'ltr',doc:'Coach Ahmed Maher | Where does it hurt?',
     full:['Full session','Whole body · at least 90 min'],
     deep:['Deep recovery session','For athletes, after competitions and intense training · whole body · at least 120 min']}},
 hi:{dir:'ltr',doc:'कोच अहमद माहेर | दर्द कहाँ है?',
- toolsL:'ज़रूरत के हिसाब से इस्तेमाल होने वाले टूल्स',typT:'अपना मसाज चुनें',typNote:'आप चुनें',ty1:'डीप टिशू मसाज',ty1p:'मांसपेशियों की गहरी परतों पर मज़बूत और सधा हुआ हाथ का दबाव, जकड़न और पुरानी गांठें खोलने के लिए।',ty2:'पीठ, गर्दन और कंधे',ty2p:'डेस्क, फोन और लंबी ड्राइव की जकड़न के लिए। पूरा ध्यान ऊपरी शरीर पर।',ty3:'और: स्पोर्ट्स मसाज',ty3p:'एथलीटों के लिए, प्रतियोगिता से पहले या बाद, ज़रूरत हो तो IASTM टूल्स, मसाज गन और कप के साथ।',stT:'सेशन में क्या होता है?',st1:'पहले बात करते हैं',st1p:'दर्द कहाँ है, आपकी सेहत का इतिहास और आपको कैसा दबाव पसंद है। फैसला आपका।',st2:'तैयारी',st2p:'मैं आपके घर पर प्रोफेशनल मसाज टेबल और साफ़ तेल लेकर आता हूँ।',st3:'मुख्य काम',st3p:'आपकी चुनी हुई जगह पर हाथ से मसाज। ज़रूरत हो तो आपकी सहमति से IASTM, मसाज गन या कप जैसे टूल्स।',st4:'आखिरी आराम',st4p:'आखिर में Breo नेक मसाजर और हल्की स्ट्रेचिंग।',st5:'सेशन के बाद',st5p:'आसान सलाह: पानी, हलचल और नतीजा बनाए रखने का तरीका।',
  brand:'कोच अहमद माहेर',pill:'प्राइवेट होम सेशन',lic:'मिस्र के अधिकारियों से लाइसेंस प्राप्त',
- h1a:'दर्द',h1b:'कहाँ है?',tag:'हम आपके शरीर को फिर से चार्ज करेंगे',sub:'मसाज और कपिंग (हिजामा) · 2017 से अनुभव',
+ h1a:'दर्द',h1b:'कहाँ है?',tag:'हम आपके शरीर को फिर से चार्ज करेंगे',sub:'स्पोर्ट्स मसाज और कपिंग (हिजामा) · 2017 से अनुभव',
  mapT:'जगह चुनें',mapHint:'नीचे किसी विकल्प पर टैप करें',batL:'सेशन के बाद आपके शरीर का चार्ज',
  zUpper:'ऊपरी शरीर',zLower:'निचला शरीर',zFull:'पूरा शरीर',zDeep:'डीप रिकवरी',aed:'दिरहम',
  tOil:'ऑयल मसाज',tIastm:'IASTM टूल्स',tGun:'मसाज गन',tFire:'फायर कपिंग',tSlide:'स्लाइडिंग कपिंग',tBreo:'Breo नेक मसाजर',
- bookThis:'यह सेशन बुक करें',allT:'सभी सेशन',allNote:'कीमत जगह और समय के अनुसार',
- r1:'फोकस्ड सेशन · ऊपरी या निचला',r2:'फुल सेशन · पूरा शरीर',r3:'डीप रिकवरी · भारी मेहनत के बाद',
+ bookThis:'यह सेशन बुक करें',allT:'सभी स्पोर्ट्स सेशन',allNote:'सभी टूल्स शामिल',
+ r1:'फोकस्ड सेशन · ऊपरी या निचला',r2:'फुल सेशन · पूरा शरीर',r3:'डीप रिकवरी · एथलीटों के लिए',
  m60:'60+ मिनट',m90:'90+ मिनट',m120:'120+ मिनट',charge:'चार्ज',
  wetT:'वेट कपिंग (हिजामा)',wetLead:'20 मिनट की रिलैक्सिंग मसाज और स्लाइडिंग कपिंग शामिल',w1:'बेसिक',w2:'कम्प्लीट',w1m:'9 कप तक · 40+ मिनट',w2m:'15 कप तक · 60+ मिनट',book:'बुक करें',
  guide:'हिजामा की पूरी गाइड और बुकिंग से पहले की प्रश्नावली',noticeB:'ध्यान दें:',notice:'कीमतों में आने-जाने का खर्च शामिल नहीं है, यह दूरी के अनुसार अलग होता है।',
@@ -461,14 +398,13 @@ hi:{dir:'ltr',doc:'कोच अहमद माहेर | दर्द कह�
     full:['फुल सेशन','पूरा शरीर · कम से कम 90 मिनट'],
     deep:['डीप रिकवरी सेशन','एथलीटों के लिए, प्रतियोगिता और भारी ट्रेनिंग के बाद · पूरा शरीर · कम से कम 120 मिनट']}},
 ur:{dir:'rtl',doc:'کوچ احمد ماہر | درد کہاں ہے؟',
- toolsL:'ضرورت کے مطابق استعمال ہونے والے ٹولز',typT:'اپنا مساج منتخب کریں',typNote:'آپ منتخب کریں',ty1:'ڈیپ ٹشو مساج',ty1p:'پٹھوں کی گہری تہوں پر مضبوط اور سوچا سمجھا ہاتھ کا دباؤ، اکڑن اور پرانی گرہیں کھولنے کے لیے۔',ty2:'کمر، گردن اور کندھے',ty2p:'ڈیسک، موبائل اور لمبی ڈرائیو کی اکڑن کے لیے۔ پوری توجہ اوپری جسم پر۔',ty3:'اور: اسپورٹس مساج',ty3p:'کھلاڑیوں کے لیے، مقابلے سے پہلے یا بعد، ضرورت ہو تو IASTM ٹولز، مساج گن اور کپ کے ساتھ۔',stT:'سیشن میں کیا ہوتا ہے؟',st1:'پہلے بات کرتے ہیں',st1p:'درد کہاں ہے، آپ کی صحت کی تاریخ اور آپ کو کیسا دباؤ پسند ہے۔ فیصلہ آپ کا۔',st2:'تیاری',st2p:'میں آپ کے گھر پر پروفیشنل مساج ٹیبل اور صاف تیل لے کر آتا ہوں۔',st3:'اصل کام',st3p:'آپ کی منتخب کردہ جگہ پر ہاتھ سے مساج۔ ضرورت ہو تو آپ کی اجازت سے IASTM، مساج گن یا کپ جیسے ٹولز۔',st4:'آخری آرام',st4p:'آخر میں Breo نیک مساجر اور ہلکی اسٹریچنگ۔',st5:'سیشن کے بعد',st5p:'آسان مشورے: پانی، حرکت اور نتیجہ برقرار رکھنے کا طریقہ۔',
  brand:'کوچ احمد ماہر',pill:'پرائیویٹ ہوم سیشن',lic:'مصری حکام سے لائسنس یافتہ',
- h1a:'درد',h1b:'کہاں ہے؟',tag:'ہم آپ کے جسم کو دوبارہ چارج کریں گے',sub:'مساج اور حجامہ · 2017 سے تجربہ',
+ h1a:'درد',h1b:'کہاں ہے؟',tag:'ہم آپ کے جسم کو دوبارہ چارج کریں گے',sub:'اسپورٹس مساج اور حجامہ · 2017 سے تجربہ',
  mapT:'جگہ منتخب کریں',mapHint:'نیچے کسی آپشن پر ٹیپ کریں',batL:'سیشن کے بعد آپ کے جسم کا چارج',
  zUpper:'اوپری جسم',zLower:'نچلا جسم',zFull:'پورا جسم',zDeep:'ڈیپ ریکوری',aed:'درہم',
  tOil:'آئل مساج',tIastm:'IASTM ٹولز',tGun:'مساج گن',tFire:'فائر کپنگ',tSlide:'سلائیڈنگ کپنگ',tBreo:'Breo نیک مساجر',
- bookThis:'یہ سیشن بک کریں',allT:'تمام سیشن',allNote:'قیمت جگہ اور وقت کے مطابق',
- r1:'فوکسڈ سیشن · اوپری یا نچلا',r2:'فل سیشن · پورا جسم',r3:'ڈیپ ریکوری · سخت محنت کے بعد',
+ bookThis:'یہ سیشن بک کریں',allT:'تمام اسپورٹس سیشن',allNote:'تمام ٹولز شامل',
+ r1:'فوکسڈ سیشن · اوپری یا نچلا',r2:'فل سیشن · پورا جسم',r3:'ڈیپ ریکوری · کھلاڑیوں کے لیے',
  m60:'60+ منٹ',m90:'90+ منٹ',m120:'120+ منٹ',charge:'چارج',
  wetT:'ویٹ کپنگ (حجامہ)',wetLead:'20 منٹ کا ریلیکسنگ مساج اور سلائیڈنگ کپنگ شامل',w1:'بیسک',w2:'مکمل',w1m:'9 کپ تک · 40+ منٹ',w2m:'15 کپ تک · 60+ منٹ',book:'بک کریں',
  guide:'حجامہ کی مکمل گائیڈ اور بکنگ سے پہلے سوالنامہ',noticeB:'نوٹ:',notice:'قیمتوں میں آنے جانے کا خرچ شامل نہیں، یہ فاصلے کے مطابق مختلف ہوتا ہے۔',
