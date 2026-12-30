@@ -124,6 +124,7 @@ html[dir="rtl"] .hero .tag{background-image:linear-gradient(270deg,var(--coral),
 .row h3{margin:0;font-size:16px;font-weight:800;line-height:1.4}
 .row .pr{font-family:'Lalezar','Cairo',sans-serif;font-size:28px;line-height:1;white-space:nowrap}
 .row .pr small{font-family:var(--body);font-size:12px;font-weight:700;color:var(--muted)}
+.row .incl{grid-column:1 / -1;justify-self:start;font-size:12px;font-weight:800;color:var(--mint);border:1px solid rgba(70,217,168,.45);border-radius:999px;padding:1px 10px}
 .meter{grid-column:1 / -1;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
 .meter i{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden;display:block}
 .meter i b{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--coral),var(--amber) 55%,var(--mint));background-size:calc(100% / var(--w)) 100%;background-position:left}
@@ -259,13 +260,13 @@ footer svg{width:28px;height:28px;flex-shrink:0}
       </div>
     </div>
     <div class="zones" role="group" aria-labelledby="mapT">
-      <button type="button" data-z="upper" aria-pressed="true"><span data-i="zUpper">الجزء العلوي</span><b><span class="ltr">200</span> <span data-i="aed">درهم</span></b></button>
-      <button type="button" data-z="lower" aria-pressed="false"><span data-i="zLower">الجزء السفلي</span><b><span class="ltr">200</span> <span data-i="aed">درهم</span></b></button>
+      <button type="button" data-z="upper" aria-pressed="true"><span data-i="zUpper">الجزء العلوي</span><b><span class="ltr">150</span> <span data-i="aed">درهم</span></b></button>
+      <button type="button" data-z="lower" aria-pressed="false"><span data-i="zLower">الجزء السفلي</span><b><span class="ltr">150</span> <span data-i="aed">درهم</span></b></button>
       <button type="button" data-z="full" aria-pressed="false"><span data-i="zFull">الجسم كله</span><b><span class="ltr">300</span> <span data-i="aed">درهم</span></b></button>
       <button type="button" data-z="deep" aria-pressed="false"><span data-i="zDeep">استشفاء عميق</span><b><span class="ltr">400</span> <span data-i="aed">درهم</span></b></button>
     </div>
     <div class="pick" aria-live="polite">
-      <div class="pick-row"><h3 id="pName">جلسة مركزة · علوي</h3><span class="pr"><span id="pPrice">200</span> <small data-i="aed">درهم</small></span></div>
+      <div class="pick-row"><h3 id="pName">جلسة مركزة · علوي</h3><span class="pr"><span id="pPrice">150</span> <small data-i="aed">درهم</small></span></div>
       <p id="pInfo"></p>
       <ul class="tools" aria-label="tools">
         <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 4.6 6 8 6 11a6 6 0 0 1-12 0c0-3 2.5-6.4 6-11z"/></svg><span data-i="tOil">مساج بالزيوت</span></li>
@@ -283,7 +284,7 @@ footer svg{width:28px;height:28px;flex-shrink:0}
   <section class="sec" aria-labelledby="allT">
     <div class="sec-h"><h2 class="disp" id="allT" data-i="allT">كل الجلسات الرياضية</h2><span class="note-pill" data-i="allNote">شاملة كل الأدوات</span></div>
     <div class="rows">
-      <div class="row"><h3 data-i="r1">جلسة مركزة · علوي أو سفلي</h3><span class="pr"><span class="ltr">200</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m60">60+ دقيقة</span><i style="--w:.5"><b style="width:50%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">50%</span></span></div></div>
+      <div class="row inc"><h3 data-i="r1">جلسة مركزة · علوي أو سفلي</h3><span class="pr"><span class="ltr">150</span> <small data-i="aed">درهم</small></span><span class="incl" data-i="incl">شاملة المواصلات</span><div class="meter"><span data-i="m60">60+ دقيقة</span><i style="--w:.5"><b style="width:50%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">50%</span></span></div></div>
       <div class="row"><h3 data-i="r2">جلسة كاملة · الجسم كله</h3><span class="pr"><span class="ltr">300</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m90">90+ دقيقة</span><i style="--w:.8"><b style="width:80%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">80%</span></span></div></div>
       <div class="row"><h3 data-i="r3">استشفاء عميق · للرياضيين</h3><span class="pr"><span class="ltr">400</span> <small data-i="aed">درهم</small></span><div class="meter"><span data-i="m120">120+ دقيقة</span><i style="--w:1"><b style="width:100%"></b></i><span><span data-i="charge">شحن</span> <span class="ltr">100%</span></span></div></div>
     </div>
@@ -300,7 +301,7 @@ footer svg{width:28px;height:28px;flex-shrink:0}
     <a class="guide" href="hijama.html"><span data-i="guide">دليل الحجامة الكامل والاستبيان قبل الحجز</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></a>
   </section>
 
-  <p class="notice" role="note"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg><span><b data-i="noticeB">تنبيه:</b> <span data-i="notice">الأسعار غير شاملة مواصلات التنقل، وتختلف حسب المسافة.</span></span></p>
+  <p class="notice" role="note"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 10v4"/><path d="M12 17h.01"/></svg><span><b data-i="noticeB">تنبيه:</b> <span data-i="notice">الجلسة المركزة (علوي أو سفلي) شاملة المواصلات. باقي الجلسات والحجامة والباقات غير شاملة مواصلات التنقل، وتختلف حسب المسافة.</span></span></p>
 
   <!-- packages -->
   <section class="sec" aria-labelledby="pkT" style="gap:14px">
@@ -353,12 +354,12 @@ ar:{dir:'rtl',doc:'كابتن أحمد ماهر | فين الوجع؟',
  r1:'جلسة مركزة · علوي أو سفلي',r2:'جلسة كاملة · الجسم كله',r3:'استشفاء عميق · للرياضيين',
  m60:'60+ دقيقة',m90:'90+ دقيقة',m120:'120+ دقيقة',charge:'شحن',
  wetT:'الحجامة الرطبة',wetLead:'شاملة تدليك استرخائي وحجامة متزحلقة لمدة 20 دقيقة',w1:'أساسية',w2:'شاملة',w1m:'لحد 9 كاسات · 40+ دقيقة',w2m:'لحد 15 كاسة · 60+ دقيقة',book:'احجز',
- guide:'دليل الحجامة الكامل والاستبيان قبل الحجز',noticeB:'تنبيه:',notice:'الأسعار غير شاملة مواصلات التنقل، وتختلف حسب المسافة.',
+ guide:'دليل الحجامة الكامل والاستبيان قبل الحجز',noticeB:'تنبيه:',notice:'الجلسة المركزة (علوي أو سفلي) شاملة المواصلات. باقي الجلسات والحجامة والباقات غير شاملة مواصلات التنقل، وتختلف حسب المسافة.',incl:'شاملة المواصلات',
  pkT:'باور بانك',pkNote:'الباقات · غير شاملة الحجامة الرطبة',
  k1:'باقة · 4 جلسات كاملة',k1n:'شحن كل أسبوع',k1m1:'الجلسة بـ',k1m2:'بدل 300 · صلاحية 6 أسابيع',buy:'اشترك في الباقة',save:'وفّر',
  best:'الأكثر توفيرًا',k2:'باقة · 8 جلسات كاملة',k2n:'شحن كامل',k2m1:'الجلسة الثامنة مجانًا + خصم 200 درهم',k2m2:'صلاحية 12 أسبوعًا',cta:'احجز على الواتساب',
- Z:{upper:['جلسة مركزة · علوي','Upper Body: الضهر والرقبة والكتف والدراعين، نصف الجسم كاملًا وليست عضلة واحدة · لا تقل عن 60 دقيقة'],
-    lower:['جلسة مركزة · سفلي','Lower Body: أسفل الضهر والحوض والرجلين، نصف الجسم كاملًا وليست عضلة واحدة · لا تقل عن 60 دقيقة'],
+ Z:{upper:['جلسة مركزة · علوي','Upper Body: الضهر والرقبة والكتف والدراعين، نصف الجسم كاملًا وليست عضلة واحدة · لا تقل عن 60 دقيقة · شاملة المواصلات'],
+    lower:['جلسة مركزة · سفلي','Lower Body: أسفل الضهر والحوض والرجلين، نصف الجسم كاملًا وليست عضلة واحدة · لا تقل عن 60 دقيقة · شاملة المواصلات'],
     full:['جلسة كاملة','الجسم كله · لا تقل عن 90 دقيقة'],
     deep:['جلسة استشفاء عميق','للرياضيين، وبعد البطولات والمجهود العالي · الجسم كله · لا تقل عن 120 دقيقة']}},
 en:{dir:'ltr',doc:'Coach Ahmed Maher | Where does it hurt?',
@@ -371,12 +372,12 @@ en:{dir:'ltr',doc:'Coach Ahmed Maher | Where does it hurt?',
  r1:'Focused session · upper or lower',r2:'Full session · whole body',r3:'Deep recovery · for athletes',
  m60:'60+ min',m90:'90+ min',m120:'120+ min',charge:'Charge',
  wetT:'Wet Cupping (Hijama)',wetLead:'Includes 20 min of relaxing massage and sliding cupping',w1:'Basic',w2:'Complete',w1m:'Up to 9 cups · 40+ min',w2m:'Up to 15 cups · 60+ min',book:'Book',
- guide:'Full hijama guide & pre-booking questionnaire',noticeB:'Please note:',notice:'Prices do not include transportation, which varies by distance.',
+ guide:'Full hijama guide & pre-booking questionnaire',noticeB:'Please note:',notice:'The focused session (upper or lower body) includes transportation. All other sessions, hijama and packages do not include transportation, which varies by distance.',incl:'Transport included',
  pkT:'Power banks',pkNote:'Packages · wet cupping not included',
  k1:'Package · 4 full sessions',k1n:'A charge every week',k1m1:'Each session',k1m2:'instead of 300 · valid 6 weeks',buy:'Get this package',save:'Save',
  best:'Best value',k2:'Package · 8 full sessions',k2n:'Full charge',k2m1:'8th session free + 200 AED off',k2m2:'valid 12 weeks',cta:'Book on WhatsApp',
- Z:{upper:['Focused session · upper','Upper body: back, neck, shoulders and arms. The whole half of the body, not a single muscle · at least 60 min'],
-    lower:['Focused session · lower','Lower body: lower back, hips and legs. The whole half of the body, not a single muscle · at least 60 min'],
+ Z:{upper:['Focused session · upper','Upper body: back, neck, shoulders and arms. The whole half of the body, not a single muscle · at least 60 min · transport included'],
+    lower:['Focused session · lower','Lower body: lower back, hips and legs. The whole half of the body, not a single muscle · at least 60 min · transport included'],
     full:['Full session','Whole body · at least 90 min'],
     deep:['Deep recovery session','For athletes, after competitions and intense training · whole body · at least 120 min']}},
 hi:{dir:'ltr',doc:'कोच अहमद माहेर | दर्द कहाँ है?',
@@ -389,12 +390,12 @@ hi:{dir:'ltr',doc:'कोच अहमद माहेर | दर्द कह�
  r1:'फोकस्ड सेशन · ऊपरी या निचला',r2:'फुल सेशन · पूरा शरीर',r3:'डीप रिकवरी · एथलीटों के लिए',
  m60:'60+ मिनट',m90:'90+ मिनट',m120:'120+ मिनट',charge:'चार्ज',
  wetT:'वेट कपिंग (हिजामा)',wetLead:'20 मिनट की रिलैक्सिंग मसाज और स्लाइडिंग कपिंग शामिल',w1:'बेसिक',w2:'कम्प्लीट',w1m:'9 कप तक · 40+ मिनट',w2m:'15 कप तक · 60+ मिनट',book:'बुक करें',
- guide:'हिजामा की पूरी गाइड और बुकिंग से पहले की प्रश्नावली',noticeB:'ध्यान दें:',notice:'कीमतों में आने-जाने का खर्च शामिल नहीं है, यह दूरी के अनुसार अलग होता है।',
+ guide:'हिजामा की पूरी गाइड और बुकिंग से पहले की प्रश्नावली',noticeB:'ध्यान दें:',notice:'फोकस्ड सेशन (ऊपरी या निचला शरीर) में आने-जाने का खर्च शामिल है। बाकी सेशन, हिजामा और पैकेज में आने-जाने का खर्च शामिल नहीं है, यह दूरी के अनुसार अलग होता है।',incl:'आने-जाने का खर्च शामिल',
  pkT:'पावर बैंक',pkNote:'पैकेज · वेट कपिंग शामिल नहीं',
  k1:'पैकेज · 4 फुल सेशन',k1n:'हर हफ्ते चार्ज',k1m1:'हर सेशन',k1m2:'300 की जगह · 6 हफ्ते तक मान्य',buy:'पैकेज लें',save:'बचत',
  best:'सबसे ज़्यादा बचत',k2:'पैकेज · 8 फुल सेशन',k2n:'फुल चार्ज',k2m1:'8वां सेशन मुफ्त + 200 दिरहम की छूट',k2m2:'12 हफ्ते तक मान्य',cta:'WhatsApp पर बुक करें',
- Z:{upper:['फोकस्ड सेशन · ऊपरी','ऊपरी शरीर: पीठ, गर्दन, कंधे और बाजू। पूरा आधा शरीर, सिर्फ एक मांसपेशी नहीं · कम से कम 60 मिनट'],
-    lower:['फोकस्ड सेशन · निचला','निचला शरीर: कमर का निचला हिस्सा, कूल्हे और पैर। पूरा आधा शरीर, सिर्फ एक मांसपेशी नहीं · कम से कम 60 मिनट'],
+ Z:{upper:['फोकस्ड सेशन · ऊपरी','ऊपरी शरीर: पीठ, गर्दन, कंधे और बाजू। पूरा आधा शरीर, सिर्फ एक मांसपेशी नहीं · कम से कम 60 मिनट · आने-जाने का खर्च शामिल'],
+    lower:['फोकस्ड सेशन · निचला','निचला शरीर: कमर का निचला हिस्सा, कूल्हे और पैर। पूरा आधा शरीर, सिर्फ एक मांसपेशी नहीं · कम से कम 60 मिनट · आने-जाने का खर्च शामिल'],
     full:['फुल सेशन','पूरा शरीर · कम से कम 90 मिनट'],
     deep:['डीप रिकवरी सेशन','एथलीटों के लिए, प्रतियोगिता और भारी ट्रेनिंग के बाद · पूरा शरीर · कम से कम 120 मिनट']}},
 ur:{dir:'rtl',doc:'کوچ احمد ماہر | درد کہاں ہے؟',
@@ -407,12 +408,12 @@ ur:{dir:'rtl',doc:'کوچ احمد ماہر | درد کہاں ہے؟',
  r1:'فوکسڈ سیشن · اوپری یا نچلا',r2:'فل سیشن · پورا جسم',r3:'ڈیپ ریکوری · کھلاڑیوں کے لیے',
  m60:'60+ منٹ',m90:'90+ منٹ',m120:'120+ منٹ',charge:'چارج',
  wetT:'ویٹ کپنگ (حجامہ)',wetLead:'20 منٹ کا ریلیکسنگ مساج اور سلائیڈنگ کپنگ شامل',w1:'بیسک',w2:'مکمل',w1m:'9 کپ تک · 40+ منٹ',w2m:'15 کپ تک · 60+ منٹ',book:'بک کریں',
- guide:'حجامہ کی مکمل گائیڈ اور بکنگ سے پہلے سوالنامہ',noticeB:'نوٹ:',notice:'قیمتوں میں آنے جانے کا خرچ شامل نہیں، یہ فاصلے کے مطابق مختلف ہوتا ہے۔',
+ guide:'حجامہ کی مکمل گائیڈ اور بکنگ سے پہلے سوالنامہ',noticeB:'نوٹ:',notice:'فوکسڈ سیشن (اوپری یا نچلا جسم) میں آنے جانے کا خرچ شامل ہے۔ باقی سیشن، حجامہ اور پیکجز میں آنے جانے کا خرچ شامل نہیں، یہ فاصلے کے مطابق مختلف ہوتا ہے۔',incl:'آنے جانے کا خرچ شامل',
  pkT:'پاور بینک',pkNote:'پیکجز · ویٹ کپنگ شامل نہیں',
  k1:'پیکج · 4 فل سیشن',k1n:'ہر ہفتے چارج',k1m1:'ہر سیشن',k1m2:'300 کے بجائے · 6 ہفتے تک قابلِ استعمال',buy:'پیکج لیں',save:'بچت',
  best:'سب سے زیادہ بچت',k2:'پیکج · 8 فل سیشن',k2n:'فل چارج',k2m1:'آٹھواں سیشن مفت + 200 درہم کی چھوٹ',k2m2:'12 ہفتے تک قابلِ استعمال',cta:'واٹس ایپ پر بک کریں',
- Z:{upper:['فوکسڈ سیشن · اوپری','اوپری جسم: کمر، گردن، کندھے اور بازو۔ پورا آدھا جسم، صرف ایک پٹھا نہیں · کم از کم 60 منٹ'],
-    lower:['فوکسڈ سیشن · نچلا','نچلا جسم: کمر کا نچلا حصہ، کولہے اور ٹانگیں۔ پورا آدھا جسم، صرف ایک پٹھا نہیں · کم از کم 60 منٹ'],
+ Z:{upper:['فوکسڈ سیشن · اوپری','اوپری جسم: کمر، گردن، کندھے اور بازو۔ پورا آدھا جسم، صرف ایک پٹھا نہیں · کم از کم 60 منٹ · آنے جانے کا خرچ شامل'],
+    lower:['فوکسڈ سیشن · نچلا','نچلا جسم: کمر کا نچلا حصہ، کولہے اور ٹانگیں۔ پورا آدھا جسم، صرف ایک پٹھا نہیں · کم از کم 60 منٹ · آنے جانے کا خرچ شامل'],
     full:['فل سیشن','پورا جسم · کم از کم 90 منٹ'],
     deep:['ڈیپ ریکوری سیشن','کھلاڑیوں کے لیے، مقابلوں اور سخت ٹریننگ کے بعد · پورا جسم · کم از کم 120 منٹ']}}
 };
@@ -425,7 +426,7 @@ en:{hi:'Hi Coach Ahmed, I would like to book: ',ask:'Hi Coach Ahmed, I would lik
   upper:'Focused session (upper body)',lower:'Focused session (lower body)',full:'Full body session',deep:'Deep recovery session',
   w1:'Wet cupping - basic',w2:'Wet cupping - complete',p1:'4 full sessions package',p2:'8 full sessions package'}
 };
-var PRICE={upper:200,lower:200,full:300,deep:400}, CHARGE={upper:50,lower:50,full:80,deep:100};
+var PRICE={upper:150,lower:150,full:300,deep:400}, CHARGE={upper:50,lower:50,full:80,deep:100};
 var lang='ar', zone='upper';
 
 function waURL(text){ return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(text); }
